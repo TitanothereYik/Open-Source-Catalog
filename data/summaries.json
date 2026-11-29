@@ -1632,5 +1632,6 @@
   "epoko77-ai/im-not-ai": "im-not-ai 係韓文 skill，用嚟喺 Claude 把機械韓文改到似人寫。要你已有嘅 Claude。最新 release 係 v2.4.8。授權係 MIT。唔會跟機畀你模型。",
   "fahniazz/claude-shorts-skills": "claude-shorts-skills 係 Claude Code skill，用嚟喺你部電腦用 three.js 同 Remotion 渲染直向短片。要你已有嘅 Claude。最新 release 係 v0.1.0。授權係 MIT。唔係 AI 影片模型，亦唔會跟機畀你遊戲或模型。",
   "loopx-project/loopx": "LoopX 係本地 agent 控制層，用嚟喺你部機記住目標同進度，再交畀你已有嘅 Codex 或 Claude 繼續做。最新 release 係 v2.4.1。授權係 Apache-2.0。唔會跟機畀你模型。",
-  "microsoft/agent-governance-toolkit": "Agent Governance Toolkit 係政策同沙盒工具，用嚟喺你已有嘅 agent 上面限權同攔截。版本檔係 5.0.0，最新 GitHub release 係 v4.1.0。授權係 MIT。唔會跟機畀你模型。"
+  "microsoft/agent-governance-toolkit": "Agent Governance Toolkit 係政策同沙盒工具，用嚟喺你已有嘅 agent 上面限權同攔截。版本檔係 5.0.0，最新 GitHub release 係 v4.1.0。授權係 MIT。唔會跟機畀你模型。",
+  "janus-sh/Janus": "Janus 係終端機 coding agent，用嚟喺你部電腦改檔同跑指令，底層用開源嘅 pi。要你自己申請免費 API key，例如 OpenRouter。最新 release 係 v0.3.2。授權係 MIT。唔會跟機畀你模型。"
 }
