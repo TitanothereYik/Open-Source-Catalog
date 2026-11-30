@@ -1640,5 +1640,7 @@
   "melonjs/melonJS": "melonJS 係 HTML5 遊戲引擎，用嚟喺瀏覽器做 2D 同 3D 遊戲，另外附 27 個 skill 畀 coding agent 跟住佢嘅寫法出碼。要你已有嘅 agent。最新 release 係 20.18.0。授權係 MIT。唔會跟機畀你模型。",
   "agentscope-ai/agentscope-java": "AgentScope Java 係 Java agent 框架，用嚟喺你部機起長時間運行嘅 agent。要 JDK 17 或以上，模型要你自己接。最新正式 release 係 v2.0.5。授權係 Apache-2.0。唔會跟機畀你模型。",
   "w01fb0ss/PiBot": "PiBot 係本地 agent 團隊，用嚟喺你部電腦一齊改檔、瀏覽同用電腦，危險步驟要你批准。底層用開源嘅 pi，模型要你自己接。最新 release 係 v0.1.1。授權係 Apache-2.0。唔會跟機畀你模型。",
-  "crestalnetwork/intentkit": "IntentKit 係自託管 agent 叢集，用嚟喺你部機管一隊你自己嘅 agent。要你自己接模型。最新 release 係 v2.6.3。授權係 MIT。唔會跟機畀你模型。"
+  "crestalnetwork/intentkit": "IntentKit 係自託管 agent 叢集，用嚟喺你部機管一隊你自己嘅 agent。要你自己接模型。最新 release 係 v2.6.3。授權係 MIT。唔會跟機畀你模型。",
+  "DeadInternetStudios/100x-engineer-skill": "100x-engineer-skill 係 coding agent skill，用嚟喺 Cursor、Claude 或 Codex 把提示變成有驗證嘅程式。要你已有嘅 agent。最新 release 係 v0.1.4。授權係 MIT。唔會跟機畀你模型，驗證亦可以失敗。",
+  "erkamyaman/unslop-anything": "unslop-anything 係介面 skill，用嚟喺你已有嘅 coding agent 搵出似 AI 生成嘅畫面同用法，再改到順眼。最新 release 係 v3.3.1。授權係 MIT。唔會跟機畀你模型。"
 }
