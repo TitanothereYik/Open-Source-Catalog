@@ -1642,5 +1642,8 @@
   "w01fb0ss/PiBot": "PiBot 係本地 agent 團隊，用嚟喺你部電腦一齊改檔、瀏覽同用電腦，危險步驟要你批准。底層用開源嘅 pi，模型要你自己接。最新 release 係 v0.1.1。授權係 Apache-2.0。唔會跟機畀你模型。",
   "crestalnetwork/intentkit": "IntentKit 係自託管 agent 叢集，用嚟喺你部機管一隊你自己嘅 agent。要你自己接模型。最新 release 係 v2.6.3。授權係 MIT。唔會跟機畀你模型。",
   "DeadInternetStudios/100x-engineer-skill": "100x-engineer-skill 係 coding agent skill，用嚟喺 Cursor、Claude 或 Codex 把提示變成有驗證嘅程式。要你已有嘅 agent。最新 release 係 v0.1.4。授權係 MIT。唔會跟機畀你模型，驗證亦可以失敗。",
-  "erkamyaman/unslop-anything": "unslop-anything 係介面 skill，用嚟喺你已有嘅 coding agent 搵出似 AI 生成嘅畫面同用法，再改到順眼。最新 release 係 v3.3.1。授權係 MIT。唔會跟機畀你模型。"
+  "erkamyaman/unslop-anything": "unslop-anything 係介面 skill，用嚟喺你已有嘅 coding agent 搵出似 AI 生成嘅畫面同用法，再改到順眼。最新 release 係 v3.3.1。授權係 MIT。唔會跟機畀你模型。",
+  "Claude-Guardian/Claude-Guardian": "Claude-Guardian 係 Claude skill，用嚟喺你部機檢查使用環境同風險。要你已有嘅 Claude 帳號。冇 release，push 係 2026-11-30。授權係 GPL-3.0。唔會代你登入，亦唔會跟機畀你帳號或模型。",
+  "beautifulrem/forge-neo-remi": "Forge Neo Remi 係本地圖像界面，用嚟喺你部機出圖，底層跟 Forge Neo。要你自己嘅權重。冇 release，push 係 2026-11-30。授權係 AGPL-3.0。唔會跟機畀你權重。",
+  "atuinsh/atuin": "Atuin 係終端機歷史工具，用嚟喺幾部機搜尋同續接你打過嘅指令，亦可以記低 agent 對話。同步可以自託管。最新 release 係 v18.25.1。授權係 MIT。唔會跟機畀你模型。"
 }
