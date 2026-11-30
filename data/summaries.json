@@ -1636,5 +1636,7 @@
   "janus-sh/Janus": "Janus 係終端機 coding agent，用嚟喺你部電腦改檔同跑指令，底層用開源嘅 pi。要你自己申請免費 API key，例如 OpenRouter。最新 release 係 v0.3.2。授權係 MIT。唔會跟機畀你模型。",
   "gokayfem/glsl-studies": "glsl-studies 收 307 個 GLSL shader 習作，用嚟喺 WebGL2 畫布睇布料、毛髮同地形點渲染。冇 release，push 係 2026-11-29。授權係 MIT。唔係完整嘅三維軟件，亦唔會跟機畀你模型。",
   "clipy-recorder/clipy": "Clipy 係本地螢幕錄影工具，用嚟喺你部機錄畫面同做逐字稿，再交畀你已有嘅 agent 睇。最新 release 係 v1.1.82。授權係 Apache-2.0。模型要自己喺本機跑，唔會跟機畀你。",
-  "fishaudio/fish-audio-hermes": "fish-audio-hermes 係 Hermes plugin，用嚟喺 Hermes 叫 Fish Audio 講嘢同聽寫。要你自己嘅 API key，聲音喺佢哋伺服器生成。最新 release 係 v1.16.0。授權係 Apache-2.0。唔會跟機畀你聲線模型。"
+  "fishaudio/fish-audio-hermes": "fish-audio-hermes 係 Hermes plugin，用嚟喺 Hermes 叫 Fish Audio 講嘢同聽寫。要你自己嘅 API key，聲音喺佢哋伺服器生成。最新 release 係 v1.16.0。授權係 Apache-2.0。唔會跟機畀你聲線模型。",
+  "melonjs/melonJS": "melonJS 係 HTML5 遊戲引擎，用嚟喺瀏覽器做 2D 同 3D 遊戲，另外附 27 個 skill 畀 coding agent 跟住佢嘅寫法出碼。要你已有嘅 agent。最新 release 係 20.18.0。授權係 MIT。唔會跟機畀你模型。",
+  "agentscope-ai/agentscope-java": "AgentScope Java 係 Java agent 框架，用嚟喺你部機起長時間運行嘅 agent。要 JDK 17 或以上，模型要你自己接。最新正式 release 係 v2.0.5。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
