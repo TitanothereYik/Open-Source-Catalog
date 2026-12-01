@@ -1648,5 +1648,7 @@
   "atuinsh/atuin": "Atuin 係終端機歷史工具，用嚟喺幾部機搜尋同續接你打過嘅指令，亦可以記低 agent 對話。同步可以自託管。最新 release 係 v18.25.1。授權係 MIT。唔會跟機畀你模型。",
   "Wangdev0/ebti": "Ebti 係市場事件記錄工具，用嚟喺你部機把 Solana、Robinhood Chain 同你自己嘅交易檔寫成同一行，並附證明。唔會落盤。冇 release，push 係 2026-12-01。授權係 MIT。唔會跟機畀你模型。",
   "spree/spree": "Spree 係自託管網店平台，用嚟喺你部機開店同接 API。要你自己嘅商品同付款設定。最新 release 係 v6.0.7。授權係 BSD-3-Clause。唔會跟機畀你模型。",
-  "browser-act/skills": "browser-act/skills 係瀏覽器 skill，用嚟喺你已有嘅 coding agent 操控本機瀏覽器。隱身同驗證碼要佢哋嘅服務。冇 release，push 係 2026-11-04。授權係 MIT。唔會跟機畀你模型。"
+  "browser-act/skills": "browser-act/skills 係瀏覽器 skill，用嚟喺你已有嘅 coding agent 操控本機瀏覽器。隱身同驗證碼要佢哋嘅服務。冇 release，push 係 2026-11-04。授權係 MIT。唔會跟機畀你模型。",
+  "garrytan/gstack": "gstack 係 coding agent skill，用嚟喺 Claude Code 或其他 agent 審代碼、擋危險指令同出帶證據嘅 PR。要你已有嘅 agent。最新 release 係 v1.105.4.0。授權係 MIT。唔會跟機畀你模型。",
+  "heilcheng/awesome-agent-skills": "awesome-agent-skills 係 skill 目錄，用嚟喺你已有嘅 coding agent 揀現成技能文字。本身唔會行任務。冇 release，push 係 2026-11-30。授權係 MIT。唔會跟機畀你模型。"
 }
