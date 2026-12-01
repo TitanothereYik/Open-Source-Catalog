@@ -1654,5 +1654,8 @@
   "R44VC0RP/dashsplat": "dashsplat 係行車片重建工具，用嚟喺你部機把六個鏡頭變成可睇嘅 Gaussian splat。程式授權係 Apache-2.0，部份下載模型係非商業。只調校作者嗰架車。冇 release，push 係 2026-11-22。唔會跟機畀你模型。",
   "langchain4j/langchain4j": "LangChain4j 係 Java 程式庫，用嚟喺 JVM 接各家模型、做工具呼叫同 RAG。要你自己嘅 API key。最新 release 係 1.24.1。授權係 Apache-2.0。唔會跟機畀你模型。",
   "dotnet/skills": "dotnet/skills 係 .NET skill，用嚟喺你已有嘅 coding agent 寫 C# 同 MSBuild。最新 tag 係 v1.0.0。授權係 MIT。唔會跟機畀你模型，亦唔會代你編譯。",
-  "MrFadiAi/Polymarket-bot": "Polymarket-bot 係交易程式，用嚟喺 Polymarket 按策略落單。要你自己嘅錢包同 API key。README 寫 v3.2，push 係 2026-09-13。授權係 MIT。唔保證賺，亦唔會跟機畀你本金。"
+  "MrFadiAi/Polymarket-bot": "Polymarket-bot 係交易程式，用嚟喺 Polymarket 按策略落單。要你自己嘅錢包同 API key。README 寫 v3.2，push 係 2026-09-13。授權係 MIT。唔保證賺，亦唔會跟機畀你本金。",
+  "ThinkInAIXYZ/deepchat": "DeepChat 係本地桌面 agent，用嚟喺你部電腦接模型、MCP 同 skill。要你自己嘅 API key 或本地模型。最新正式 release 係 v1.1.4。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "Q00/ouroboros": "Ouroboros 係 coding agent 外層，用嚟喺你已有嘅 Claude Code 或 Codex 先問清楚先寫碼。最新 release 係 v0.65.7。授權係 MIT。唔會跟機畀你模型，亦唔會自己訓練權重。",
+  "Mathieu2301/TickWire": "TickWire 係行情工具，用嚟喺你部機拉官方報價、計指標同回測。要你自己嘅交易所 key。最新 tag 係 v0.1.1。授權係 ISC。唔會落盤，亦唔會跟機畀你本金。"
 }
