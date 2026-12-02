@@ -1661,5 +1661,8 @@
   "different-ai/openwork": "OpenWork 係桌面 agent，用嚟喺你部電腦經 OpenCode 做檔案工作。要你自己嘅 API key 或本地模型。主體係 MIT，ee 目錄另有企業授權。最新 release 係 v0.18.75。唔會跟機畀你模型。",
   "DEEIX-AI/cpui": "CPUI 係 Rust 介面工具，用嚟喺你部電腦用 CPU 畫原生視窗。要你自己寫嘅程式。最新 release 係 v0.1.2。授權係 Apache-2.0。唔係三維軟件，亦唔會跟機畀你模型。",
   "gokayfem/image-to-sculpt": "image-to-sculpt 係 coding agent skill，用嚟喺你已有嘅 agent 把一張圖雕成可對圖嘅立體。完整流程要 fal key 同 Blender。冇 release，push 係 2026-11-08。授權係 MIT。唔會跟機畀你模型。",
-  "sergebulaev/linkedin-skills": "linkedin-skills 係寫帖 skill，用嚟喺 Claude Code 或 Codex 起草內容，出街前要你批准。要你已有嘅 agent。最新 release 係 v1.1.31。授權係 MIT。唔會跟機畀你 LinkedIn 帳號。"
+  "sergebulaev/linkedin-skills": "linkedin-skills 係寫帖 skill，用嚟喺 Claude Code 或 Codex 起草內容，出街前要你批准。要你已有嘅 agent。最新 release 係 v1.1.31。授權係 MIT。唔會跟機畀你 LinkedIn 帳號。",
+  "codepawl/creator-generalist": "creator-generalist 係 2D 同 3D skill，用嚟喺你已有嘅 coding agent 做動畫同模型。Blender 要你自己裝。冇 release，push 係 2026-11-28。授權係 MIT。唔會跟機畀你模型。",
+  "0x0funky/agent-sprite-forge": "agent-sprite-forge 係畫精靈 skill，用嚟喺你已有嘅 coding agent 出透明圖同動畫。圖像模型要靠你個 agent。最新 release 係 v0.6.0。授權係 MIT。唔會跟機畀你模型。",
+  "vinvcn/mattpocock-skills-zh-CN": "mattpocock-skills-zh-CN 係 Matt Pocock skills 嘅簡體中文翻譯，用嚟喺你已有嘅 coding agent 做工程步驟。非官方。最新 release 係 v1.3.3。授權係 MIT。唔會跟機畀你模型。"
 }
