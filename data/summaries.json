@@ -1657,5 +1657,6 @@
   "MrFadiAi/Polymarket-bot": "Polymarket-bot 係交易程式，用嚟喺 Polymarket 按策略落單。要你自己嘅錢包同 API key。README 寫 v3.2，push 係 2026-09-13。授權係 MIT。唔保證賺，亦唔會跟機畀你本金。",
   "ThinkInAIXYZ/deepchat": "DeepChat 係本地桌面 agent，用嚟喺你部電腦接模型、MCP 同 skill。要你自己嘅 API key 或本地模型。最新正式 release 係 v1.1.4。授權係 Apache-2.0。唔會跟機畀你模型。",
   "Q00/ouroboros": "Ouroboros 係 coding agent 外層，用嚟喺你已有嘅 Claude Code 或 Codex 先問清楚先寫碼。最新 release 係 v0.65.7。授權係 MIT。唔會跟機畀你模型，亦唔會自己訓練權重。",
-  "Mathieu2301/TickWire": "TickWire 係行情工具，用嚟喺你部機拉官方報價、計指標同回測。要你自己嘅交易所 key。最新 tag 係 v0.1.1。授權係 ISC。唔會落盤，亦唔會跟機畀你本金。"
+  "Mathieu2301/TickWire": "TickWire 係行情工具，用嚟喺你部機拉官方報價、計指標同回測。要你自己嘅交易所 key。最新 tag 係 v0.1.1。授權係 ISC。唔會落盤，亦唔會跟機畀你本金。",
+  "different-ai/openwork": "OpenWork 係桌面 agent，用嚟喺你部電腦經 OpenCode 做檔案工作。要你自己嘅 API key 或本地模型。主體係 MIT，ee 目錄另有企業授權。最新 release 係 v0.18.75。唔會跟機畀你模型。"
 }
