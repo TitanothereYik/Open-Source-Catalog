@@ -1665,5 +1665,7 @@
   "codepawl/creator-generalist": "creator-generalist 係 2D 同 3D skill，用嚟喺你已有嘅 coding agent 做動畫同模型。Blender 要你自己裝。冇 release，push 係 2026-11-28。授權係 MIT。唔會跟機畀你模型。",
   "0x0funky/agent-sprite-forge": "agent-sprite-forge 係畫精靈 skill，用嚟喺你已有嘅 coding agent 出透明圖同動畫。圖像模型要靠你個 agent。最新 release 係 v0.6.0。授權係 MIT。唔會跟機畀你模型。",
   "vinvcn/mattpocock-skills-zh-CN": "mattpocock-skills-zh-CN 係 Matt Pocock skills 嘅簡體中文翻譯，用嚟喺你已有嘅 coding agent 做工程步驟。非官方。最新 release 係 v1.3.3。授權係 MIT。唔會跟機畀你模型。",
-  "Moh4696/inkworks-skill": "inkworks-skill 係 coding agent skill，用嚟喺你已有嘅 agent 畫互動立體說明頁，樣式似工程圖。冇 release，push 係 2026-11-25。授權係 MIT。唔會跟機畀你模型。"
+  "Moh4696/inkworks-skill": "inkworks-skill 係 coding agent skill，用嚟喺你已有嘅 agent 畫互動立體說明頁，樣式似工程圖。冇 release，push 係 2026-11-25。授權係 MIT。唔會跟機畀你模型。",
+  "wrong-nebula/forma": "Forma 係 Rust 立體建模引擎，用嚟喺你已有嘅 agent 做網格同布林運算，並附 MCP。最新 release 係 v0.4.2。授權係 GPL-3.0。唔係 Blender 本身，亦唔會跟機畀你模型。",
+  "LibreChat-AI/LibreChat": "LibreChat 係自託管聊天台，用嚟喺你部機接各家模型同 agent。要你自己嘅 API key 或本地模型。最新 tag 係 v0.8.9，標住 pre-release。授權係 MIT。唔會跟機畀你模型。"
 }
