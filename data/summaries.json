@@ -1669,5 +1669,7 @@
   "wrong-nebula/forma": "Forma 係 Rust 立體建模引擎，用嚟喺你已有嘅 agent 做網格同布林運算，並附 MCP。最新 release 係 v0.4.2。授權係 GPL-3.0。唔係 Blender 本身，亦唔會跟機畀你模型。",
   "LibreChat-AI/LibreChat": "LibreChat 係自託管聊天台，用嚟喺你部機接各家模型同 agent。要你自己嘅 API key 或本地模型。最新 tag 係 v0.8.9，標住 pre-release。授權係 MIT。唔會跟機畀你模型。",
   "lumtekvn/lumreels": "LumReels 係直向影片工具，用嚟喺你部機把文字編成畫面再出 9:16 片。要你已有嘅模型寫場景。最新 release 係 v0.2.0。授權係 MIT。唔會跟機畀你影片模型。",
-  "rlaope/oh-my-hermes": "oh-my-hermes 係本地 agent，用嚟喺你部機同時叫幾個同事式 agent 做嘢。要你自己嘅模型。最新 release 係 v5.0.2。授權係 MIT。唔會跟機畀你模型。"
+  "rlaope/oh-my-hermes": "oh-my-hermes 係本地 agent，用嚟喺你部機同時叫幾個同事式 agent 做嘢。要你自己嘅模型。最新 release 係 v5.0.2。授權係 MIT。唔會跟機畀你模型。",
+  "Budibase/budibase": "Budibase 係自託管操作平台，用嚟喺你部機起 agent、應用同自動化。要你自己嘅模型。項目話整體當 GPL-3.0，付費功能包係 BSL。最新 release 係 v4.3.0。唔會跟機畀你模型。",
+  "54yyyu/zotero-mcp": "zotero-mcp 係 MCP 伺服器，用嚟喺你已有嘅 agent 搜尋同讀你部 Zotero 圖書館。要你自己嘅 Zotero。最新 release 係 v0.17.5。授權係 MIT。唔會跟機畀你模型。"
 }
