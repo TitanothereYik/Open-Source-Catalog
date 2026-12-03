@@ -1671,5 +1671,8 @@
   "lumtekvn/lumreels": "LumReels 係直向影片工具，用嚟喺你部機把文字編成畫面再出 9:16 片。要你已有嘅模型寫場景。最新 release 係 v0.2.0。授權係 MIT。唔會跟機畀你影片模型。",
   "rlaope/oh-my-hermes": "oh-my-hermes 係本地 agent，用嚟喺你部機同時叫幾個同事式 agent 做嘢。要你自己嘅模型。最新 release 係 v5.0.2。授權係 MIT。唔會跟機畀你模型。",
   "Budibase/budibase": "Budibase 係自託管操作平台，用嚟喺你部機起 agent、應用同自動化。要你自己嘅模型。項目話整體當 GPL-3.0，付費功能包係 BSL。最新 release 係 v4.3.0。唔會跟機畀你模型。",
-  "54yyyu/zotero-mcp": "zotero-mcp 係 MCP 伺服器，用嚟喺你已有嘅 agent 搜尋同讀你部 Zotero 圖書館。要你自己嘅 Zotero。最新 release 係 v0.17.5。授權係 MIT。唔會跟機畀你模型。"
+  "54yyyu/zotero-mcp": "zotero-mcp 係 MCP 伺服器，用嚟喺你已有嘅 agent 搜尋同讀你部 Zotero 圖書館。要你自己嘅 Zotero。最新 release 係 v0.17.5。授權係 MIT。唔會跟機畀你模型。",
+  "OpenSenseNova/SenseNova-Skills": "SenseNova-Skills 係辦公 skill，用嚟喺你已有嘅 agent 做文件同簡報。模型要接 SenseNova。冇 release，push 係 2026-11-26。授權係 MIT。唔會跟機畀你模型。",
+  "antfu/skills": "antfu/skills 係 skill 目錄，用嚟喺你已有嘅 agent 跟 Anthony Fu 嘅寫法。作者話未全面試過效果。冇 release，push 係 2026-11-27。授權係 MIT。唔會跟機畀你模型。",
+  "ranaroussi/qtpylib": "QTPyLib 係交易程式庫，用嚟喺你部機寫策略同回測。實盤要你自己嘅 Interactive Brokers。setup.py 寫 1.5.84。授權係 Apache-2.0。唔保證賺，亦唔會跟機畀你帳戶。"
 }
