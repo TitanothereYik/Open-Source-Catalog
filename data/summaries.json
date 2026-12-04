@@ -1674,5 +1674,7 @@
   "54yyyu/zotero-mcp": "zotero-mcp 係 MCP 伺服器，用嚟喺你已有嘅 agent 搜尋同讀你部 Zotero 圖書館。要你自己嘅 Zotero。最新 release 係 v0.17.5。授權係 MIT。唔會跟機畀你模型。",
   "OpenSenseNova/SenseNova-Skills": "SenseNova-Skills 係辦公 skill，用嚟喺你已有嘅 agent 做文件同簡報。模型要接 SenseNova。冇 release，push 係 2026-11-26。授權係 MIT。唔會跟機畀你模型。",
   "antfu/skills": "antfu/skills 係 skill 目錄，用嚟喺你已有嘅 agent 跟 Anthony Fu 嘅寫法。作者話未全面試過效果。冇 release，push 係 2026-11-27。授權係 MIT。唔會跟機畀你模型。",
-  "ranaroussi/qtpylib": "QTPyLib 係交易程式庫，用嚟喺你部機寫策略同回測。實盤要你自己嘅 Interactive Brokers。setup.py 寫 1.5.84。授權係 Apache-2.0。唔保證賺，亦唔會跟機畀你帳戶。"
+  "ranaroussi/qtpylib": "QTPyLib 係交易程式庫，用嚟喺你部機寫策略同回測。實盤要你自己嘅 Interactive Brokers。setup.py 寫 1.5.84。授權係 Apache-2.0。唔保證賺，亦唔會跟機畀你帳戶。",
+  "sherwinvishesh/clara": "Clara 係專案板，用嚟喺你個 repo 用 Markdown 記工作，人用命令列，agent 用 MCP 領票。要你已有嘅 coding agent。最新 release 係 v1.0.0。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "WeWorker/WeWorker": "WeWorker 係桌面 agent，用嚟喺你部電腦按你講嘅話去網站做動作。要你自己嘅模型同登入。最新 release 係 v1.2.0。授權係 Apache-2.0。唔會跟機畀你帳戶。"
 }
