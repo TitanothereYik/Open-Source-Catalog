@@ -1679,5 +1679,8 @@
   "WeWorker/WeWorker": "WeWorker 係桌面 agent，用嚟喺你部電腦按你講嘅話去網站做動作。要你自己嘅模型同登入。最新 release 係 v1.2.0。授權係 Apache-2.0。唔會跟機畀你帳戶。",
   "LemonFace0309/charles-skills": "charles-skills 係設計同剪片 skill，用嚟喺你已有嘅 Claude Code 或 Codex 做畫面同短片。冇 release，push 係 2026-12-03。授權係 MIT。唔會跟機畀你影片模型。",
   "UfoMiao/zcf": "ZCF 係設定工具，用嚟喺你部機幫 Claude Code 同 Codex 做好初始配置。要你已有嘅工具。最新 release 係 3.7.3。授權係 MIT。唔會跟機畀你模型。",
-  "apache/maka": "Apache Maka 係孵化中嘅 agent 工作臺，用嚟喺你部機記錄 agent 做過嘅每一步。要你自己嘅模型。最新 tag 係 v0.2.2-incubating-rc2。授權係 Apache-2.0。唔會跟機畀你模型。"
+  "apache/maka": "Apache Maka 係孵化中嘅 agent 工作臺，用嚟喺你部機記錄 agent 做過嘅每一步。要你自己嘅模型。最新 tag 係 v0.2.2-incubating-rc2。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "ThinkFlowLab/OpenDirector": "OpenDirector 係本地影片工作臺，用嚟喺你部機傾稿同出短片。要你自己嘅模型。最新 release 係 v0.1.7。授權係 Apache-2.0。唔會跟機畀你影片模型。",
+  "backnotprop/pstack": "pstack 係工程 skill，用嚟喺你已有嘅 Claude、Codex 或 Cursor 跟嚴格步驟寫碼。呢個係上游插件嘅獨立鏡像。冇 release，push 係 2026-12-04。授權係 MIT。唔會跟機畀你模型。",
+  "aiwaves-cn/agents": "Agents 係研究框架，用嚟喺你部機試自我演進嘅語言 agent。要你自己嘅模型。冇 release，最後 push 係 2024-09-26。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
