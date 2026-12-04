@@ -1682,5 +1682,7 @@
   "apache/maka": "Apache Maka 係孵化中嘅 agent 工作臺，用嚟喺你部機記錄 agent 做過嘅每一步。要你自己嘅模型。最新 tag 係 v0.2.2-incubating-rc2。授權係 Apache-2.0。唔會跟機畀你模型。",
   "ThinkFlowLab/OpenDirector": "OpenDirector 係本地影片工作臺，用嚟喺你部機傾稿同出短片。要你自己嘅模型。最新 release 係 v0.1.7。授權係 Apache-2.0。唔會跟機畀你影片模型。",
   "backnotprop/pstack": "pstack 係工程 skill，用嚟喺你已有嘅 Claude、Codex 或 Cursor 跟嚴格步驟寫碼。呢個係上游插件嘅獨立鏡像。冇 release，push 係 2026-12-04。授權係 MIT。唔會跟機畀你模型。",
-  "aiwaves-cn/agents": "Agents 係研究框架，用嚟喺你部機試自我演進嘅語言 agent。要你自己嘅模型。冇 release，最後 push 係 2024-09-26。授權係 Apache-2.0。唔會跟機畀你模型。"
+  "aiwaves-cn/agents": "Agents 係研究框架，用嚟喺你部機試自我演進嘅語言 agent。要你自己嘅模型。冇 release，最後 push 係 2024-09-26。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "rllm-org/rllm": "rLLM 係強化學習訓練框架，用嚟喺你部機訓練語言模型做工具同推理。要你自己嘅底模同顯示卡。最新 tag 係 v0.3.0-pre。授權係 Apache-2.0。唔會跟機畀你訓練好嘅模型。",
+  "TabularisDB/tabularis": "Tabularis 係桌面 SQL 工具，用嚟喺你部機連資料庫、畫圖同解釋查詢。另外有 MCP 畀你已有嘅 agent 用。最新 release 係 v0.35.0。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
