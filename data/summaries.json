@@ -1686,5 +1686,7 @@
   "rllm-org/rllm": "rLLM 係強化學習訓練框架，用嚟喺你部機訓練語言模型做工具同推理。要你自己嘅底模同顯示卡。最新 tag 係 v0.3.0-pre。授權係 Apache-2.0。唔會跟機畀你訓練好嘅模型。",
   "TabularisDB/tabularis": "Tabularis 係桌面 SQL 工具，用嚟喺你部機連資料庫、畫圖同解釋查詢。另外有 MCP 畀你已有嘅 agent 用。最新 release 係 v0.35.0。授權係 Apache-2.0。唔會跟機畀你模型。",
   "KnockOutEZ/wigolo": "wigolo 係本地網頁情報 MCP，用嚟喺你部機幫已有嘅 coding agent 搜尋、抓頁同爬站。最新 release 係 v0.3.6，而家係公開 beta。授權係 AGPL-3.0。公司想唔受呢份授權約束，可以另買商業授權。唔會跟機畀你模型。",
-  "eugeniughelbur/obsidian-second-brain": "Second Brain 係 agent 記憶 skill，用嚟喺你部機將 Claude Code、Codex 同 Cursor 嘅工作寫成 Markdown。核心指令唔使 key。研究、X 同影片要你自己嘅 key。最新 release 係 v0.20.0。授權係 MIT。唔會跟機畀你模型。"
+  "eugeniughelbur/obsidian-second-brain": "Second Brain 係 agent 記憶 skill，用嚟喺你部機將 Claude Code、Codex 同 Cursor 嘅工作寫成 Markdown。核心指令唔使 key。研究、X 同影片要你自己嘅 key。最新 release 係 v0.20.0。授權係 MIT。唔會跟機畀你模型。",
+  "iflytek/skillhub": "SkillHub 係企業 skill 登記庫，用嚟喺你自己嘅伺服器發布同管理 agent skill。可以用 Docker 或者 Kubernetes。最新 release 係 v0.2.30。授權係 Apache-2.0。唔會跟機畀你模型，skill 內容要你自己放上去。",
+  "breaking-brake/cc-wf-studio": "CC Workflow Studio 係 VS Code 畫布，用嚟喺你部機畫 agent 流程，再匯出成 Claude Code、Cursor 嘅 skill 同指令。最新 release 係 3.36.0。repo 最後推送係 2026-10-07。授權係 AGPL-3.0。唔會跟機畀你模型。"
 }
