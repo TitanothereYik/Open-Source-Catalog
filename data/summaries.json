@@ -1690,5 +1690,10 @@
   "iflytek/skillhub": "SkillHub 係企業 skill 登記庫，用嚟喺你自己嘅伺服器發布同管理 agent skill。可以用 Docker 或者 Kubernetes。最新 release 係 v0.2.30。授權係 Apache-2.0。唔會跟機畀你模型，skill 內容要你自己放上去。",
   "breaking-brake/cc-wf-studio": "CC Workflow Studio 係 VS Code 畫布，用嚟喺你部機畫 agent 流程，再匯出成 Claude Code、Cursor 嘅 skill 同指令。最新 release 係 3.36.0。repo 最後推送係 2026-10-07。授權係 AGPL-3.0。唔會跟機畀你模型。",
   "Nyxera0x/blueprint": "blueprint 係 Claude Code skill，用嚟喺 Blender 將草圖、圖則或參考相砌成三維嘅屋。要 Blender 4.2 同 Claude Code。CC0 物料另下載。冇 ElevenLabs key 就只得動作聲。未有 release。授權 MIT。唔會跟機畀你模型。",
-  "Aaryan1524/Visualize": "Visualize 係 agent skill，用嚟喺你部機做可逐步睇嘅立體圖解，再用離線 Kokoro 配音。你要 Claude Code 或 Codex，同 Node 24。最新 release 係 v3.1.0，主線寫住 3.2.0。授權係 MIT。聲音模型要另下載。唔會跟機畀你模型。"
+  "Aaryan1524/Visualize": "Visualize 係 agent skill，用嚟喺你部機做可逐步睇嘅立體圖解，再用離線 Kokoro 配音。你要 Claude Code 或 Codex，同 Node 24。最新 release 係 v3.1.0，主線寫住 3.2.0。授權係 MIT。聲音模型要另下載。唔會跟機畀你模型。",
+  "haziqahmedqasmi/PeakCut": "PeakCut 係自己托管嘅剪片程式，用嚟喺你部機將長片同直播剪成直片加字幕。要 Python、ffmpeg 同你自己嘅 AI key，冇 key 就唔會出片。英文語音模型預設另下載。網站版係另一個收費計劃。未有 release。授權 MIT。唔會跟機畀你模型。",
+  "JamesDimachkie/make-the-film": "make-the-film 係 coding agent skill，用嚟喺你部機由一句嘅要求做短片，聲畫由 agent 自己寫程式砌。你要 Claude Code、Codex 或 Cursor。最新 release 係 v1.0.0。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "chaitin/MonkeyAI": "MonkeyAI 係團隊 AI 工作台，用嚟喺你自己嘅伺服器做文件、寫程式同設計。模型同 API key 要你自己接。最新 release 叫 MonkeyCode v26072801，repo 最後推送係 2026-12-04。授權係 AGPL-3.0。唔會跟機畀你模型。",
+  "metalbear-co/mirrord": "mirrord 係 Kubernetes 工具，用嚟喺你部機跑程式，同時借用叢集入面 pod 嘅網絡同環境。你要自己有叢集。預設會送匿名用量，可以關掉。最新 release 係 3.294.0。授權 MIT。唔會跟機畀你模型。",
+  "VAST-AI-Research/UniRig": "UniRig 係自動綁骨程式，用嚟喺你部機為三維角色估骨架同蒙皮。模型要另下載。未有 release，最後推送係 2026-06-04。授權 MIT。唔會跟機畀你訓練好嘅模型。"
 }
