@@ -1702,5 +1702,7 @@
   "tinyplex/tinybase": "TinyBase 係本地反應式資料庫，用嚟喺你部機存表同同步。另外有一隻 skill 畀已有嘅 agent 用。最新穩定 release 係 v10.1.0，v10.2.0-beta.3 係 pre-release。授權 MIT。唔會跟機畀你模型。",
   "EvoScientist/EvoScientist": "EvoScientist 係研究 agent，用嚟喺你部機計劃實驗、查文獻同寫程式。要你自己嘅 API key、訂閱登入，或者本地 Ollama。最新 release 係 v0.4.6。Windows 安裝檔未簽署。授權係 Apache-2.0。唔會跟機畀你模型。",
   "ag2ai/ag2": "AG2 係 agent 框架，用嚟喺你部機安排多個 agent 一齊做嘢。呢個 repo 係 Apache-2.0，由 microsoft/autogen v0.2.35 分支出嚟，原碼部分仍然係 MIT。要你自己嘅模型或 API key。最新 release 係 v1.4.0。唔會跟機畀你模型。",
-  "HamSanders/soundbox": "Soundbox 係本地聲音程式，用嚟喺你部機做音效、有詞音樂、配音同聲音克隆。模型要另下載，其中幾個唔畀商業用。最新 release 係 v0.8.0。程式而家叫 Mirli。授權 MIT 只包程式碼。另外有 MCP 同 skill 畀已有嘅 agent 用。"
+  "HamSanders/soundbox": "Soundbox 係本地聲音程式，用嚟喺你部機做音效、有詞音樂、配音同聲音克隆。模型要另下載，其中幾個唔畀商業用。最新 release 係 v0.8.0。程式而家叫 Mirli。授權 MIT 只包程式碼。另外有 MCP 同 skill 畀已有嘅 agent 用。",
+  "clidey/whodb": "WhoDB 係自己托管嘅資料庫工作台，用嚟喺你部機連資料庫，亦有 MCP 畀已有嘅 agent。AI 要你自己嘅供應商或本地 Ollama。呢個 repo 係 Community 版，Apache-2.0。另有收費嘅 Platform。最新 release 係 0.142.0。唔會跟機畀你模型。",
+  "aipoch/open-science": "Open-Science 係本地研究工作台，用嚟喺你部機做可重現嘅科學流程，有 skill 同 MCP。模型要你自己接。最新 release 係 v1.4.2。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
