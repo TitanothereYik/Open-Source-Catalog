@@ -1698,5 +1698,7 @@
   "VAST-AI-Research/UniRig": "UniRig 係自動綁骨程式，用嚟喺你部機為三維角色估骨架同蒙皮。模型要另下載。未有 release，最後推送係 2026-06-04。授權 MIT。唔會跟機畀你訓練好嘅模型。",
   "HappyFox001/CleanJepa": "CleanJepa 係純 PyTorch 嘅 JEPA 同潛在世界模型庫，用嚟喺你部機訓練同規劃。要 Python 3.10、PyTorch 2.1 同你自己嘅數據。最新 release 係 v0.2.0。授權 MIT。唔會跟機畀你訓練好嘅模型。",
   "ovis-sh/ovis": "Ovis 係桌面同電話客戶端，用嚟喺你部機同已經跑緊嘅 Claude Code 或 Codex 傾計。電話只係連去你部機。最新 release 係 v0.5.15。授權 MIT。唔會跟機畀你模型。",
-  "michael-denyer/pstack-claude": "pstack-claude 係 agent skill 套件，用嚟喺 Claude Code 等工具跑 Poteto pstack 同幾份 Cursor skill 嘅移植。你要自己有個 coding agent。最新 release 係 v0.9.177。授權 MIT。唔會跟機畀你模型。"
+  "michael-denyer/pstack-claude": "pstack-claude 係 agent skill 套件，用嚟喺 Claude Code 等工具跑 Poteto pstack 同幾份 Cursor skill 嘅移植。你要自己有個 coding agent。最新 release 係 v0.9.177。授權 MIT。唔會跟機畀你模型。",
+  "tinyplex/tinybase": "TinyBase 係本地反應式資料庫，用嚟喺你部機存表同同步。另外有一隻 skill 畀已有嘅 agent 用。最新穩定 release 係 v10.1.0，v10.2.0-beta.3 係 pre-release。授權 MIT。唔會跟機畀你模型。",
+  "EvoScientist/EvoScientist": "EvoScientist 係研究 agent，用嚟喺你部機計劃實驗、查文獻同寫程式。要你自己嘅 API key、訂閱登入，或者本地 Ollama。最新 release 係 v0.4.6。Windows 安裝檔未簽署。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
