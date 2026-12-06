@@ -1695,5 +1695,8 @@
   "JamesDimachkie/make-the-film": "make-the-film 係 coding agent skill，用嚟喺你部機由一句嘅要求做短片，聲畫由 agent 自己寫程式砌。你要 Claude Code、Codex 或 Cursor。最新 release 係 v1.0.0。授權係 Apache-2.0。唔會跟機畀你模型。",
   "chaitin/MonkeyAI": "MonkeyAI 係團隊 AI 工作台，用嚟喺你自己嘅伺服器做文件、寫程式同設計。模型同 API key 要你自己接。最新 release 叫 MonkeyCode v26072801，repo 最後推送係 2026-12-04。授權係 AGPL-3.0。唔會跟機畀你模型。",
   "metalbear-co/mirrord": "mirrord 係 Kubernetes 工具，用嚟喺你部機跑程式，同時借用叢集入面 pod 嘅網絡同環境。你要自己有叢集。預設會送匿名用量，可以關掉。最新 release 係 3.294.0。授權 MIT。唔會跟機畀你模型。",
-  "VAST-AI-Research/UniRig": "UniRig 係自動綁骨程式，用嚟喺你部機為三維角色估骨架同蒙皮。模型要另下載。未有 release，最後推送係 2026-06-04。授權 MIT。唔會跟機畀你訓練好嘅模型。"
+  "VAST-AI-Research/UniRig": "UniRig 係自動綁骨程式，用嚟喺你部機為三維角色估骨架同蒙皮。模型要另下載。未有 release，最後推送係 2026-06-04。授權 MIT。唔會跟機畀你訓練好嘅模型。",
+  "HappyFox001/CleanJepa": "CleanJepa 係純 PyTorch 嘅 JEPA 同潛在世界模型庫，用嚟喺你部機訓練同規劃。要 Python 3.10、PyTorch 2.1 同你自己嘅數據。最新 release 係 v0.2.0。授權 MIT。唔會跟機畀你訓練好嘅模型。",
+  "ovis-sh/ovis": "Ovis 係桌面同電話客戶端，用嚟喺你部機同已經跑緊嘅 Claude Code 或 Codex 傾計。電話只係連去你部機。最新 release 係 v0.5.15。授權 MIT。唔會跟機畀你模型。",
+  "michael-denyer/pstack-claude": "pstack-claude 係 agent skill 套件，用嚟喺 Claude Code 等工具跑 Poteto pstack 同幾份 Cursor skill 嘅移植。你要自己有個 coding agent。最新 release 係 v0.9.177。授權 MIT。唔會跟機畀你模型。"
 }
