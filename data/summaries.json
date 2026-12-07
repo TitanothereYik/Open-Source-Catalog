@@ -1708,5 +1708,6 @@
   "xikhar/pixelcore": "pixelcore 係 agent skill，用嚟喺你部機用 WebGL2 引擎砌像素嘅遊戲同動畫。你要自己有 Claude Code 或同類 agent。最新 release 係 v0.2.0。授權 MIT。唔會跟機畀你模型，畫面由引擎計出嚟。",
   "infinitary-labs/infinitary-apps": "Infinitary 係桌面 AI 工作室，用嚟喺你部機叫一組 agent 做嘢，另有 iPhone 同 iPad 配套。模型用你已有嘅訂閱或 key。最新穩定 release 係 v0.8.15，之後 tag 標住 pre-release。授權 MIT。唔會跟機畀你模型。",
   "mdpsec/bug-bounty-hunting-prompts": "呢套係 bug bounty skill，用嚟喺 Claude Code 或 Codex 跟一份有證據嘅流程。你要自己有個 coding agent。佢唔會自己去掃。最新 release 係 v1.0.0。授權 MIT。唔會跟機畀你掃描程式。",
-  "conductor-oss/conductor": "Conductor 係耐用工作流引擎，用嚟喺你部機安排微服務同 agent，做完嘅步驟會記住。你要自己起伺服器同接模型。最新穩定 release 係 v3.34.10，之後 rc 係 pre-release。授權係 Apache-2.0。唔會跟機畀你模型。"
+  "conductor-oss/conductor": "Conductor 係耐用工作流引擎，用嚟喺你部機安排微服務同 agent，做完嘅步驟會記住。你要自己起伺服器同接模型。最新穩定 release 係 v3.34.10，之後 rc 係 pre-release。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "EL4CTEO/rust-blender-mcp": "rust-blender-mcp 係用 Rust 寫嘅 Blender MCP，用嚟喺你部機畀已有嘅 coding agent 改場景。要 Blender 4.2 同 Claude 或其他 MCP 客戶端。最新 release 係 v0.2.3。授權係 Apache-2.0。唔會跟機畀你模型。"
 }
