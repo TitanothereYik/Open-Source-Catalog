@@ -1704,5 +1704,7 @@
   "ag2ai/ag2": "AG2 係 agent 框架，用嚟喺你部機安排多個 agent 一齊做嘢。呢個 repo 係 Apache-2.0，由 microsoft/autogen v0.2.35 分支出嚟，原碼部分仍然係 MIT。要你自己嘅模型或 API key。最新 release 係 v1.4.0。唔會跟機畀你模型。",
   "HamSanders/soundbox": "Soundbox 係本地聲音程式，用嚟喺你部機做音效、有詞音樂、配音同聲音克隆。模型要另下載，其中幾個唔畀商業用。最新 release 係 v0.8.0。程式而家叫 Mirli。授權 MIT 只包程式碼。另外有 MCP 同 skill 畀已有嘅 agent 用。",
   "clidey/whodb": "WhoDB 係自己托管嘅資料庫工作台，用嚟喺你部機連資料庫，亦有 MCP 畀已有嘅 agent。AI 要你自己嘅供應商或本地 Ollama。呢個 repo 係 Community 版，Apache-2.0。另有收費嘅 Platform。最新 release 係 0.142.0。唔會跟機畀你模型。",
-  "aipoch/open-science": "Open-Science 係本地研究工作台，用嚟喺你部機做可重現嘅科學流程，有 skill 同 MCP。模型要你自己接。最新 release 係 v1.4.2。授權係 Apache-2.0。唔會跟機畀你模型。"
+  "aipoch/open-science": "Open-Science 係本地研究工作台，用嚟喺你部機做可重現嘅科學流程，有 skill 同 MCP。模型要你自己接。最新 release 係 v1.4.2。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "xikhar/pixelcore": "pixelcore 係 agent skill，用嚟喺你部機用 WebGL2 引擎砌像素嘅遊戲同動畫。你要自己有 Claude Code 或同類 agent。最新 release 係 v0.2.0。授權 MIT。唔會跟機畀你模型，畫面由引擎計出嚟。",
+  "infinitary-labs/infinitary-apps": "Infinitary 係桌面 AI 工作室，用嚟喺你部機叫一組 agent 做嘢，另有 iPhone 同 iPad 配套。模型用你已有嘅訂閱或 key。最新穩定 release 係 v0.8.15，之後 tag 標住 pre-release。授權 MIT。唔會跟機畀你模型。"
 }
