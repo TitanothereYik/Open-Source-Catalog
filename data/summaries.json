@@ -1712,5 +1712,7 @@
   "EL4CTEO/rust-blender-mcp": "rust-blender-mcp 係用 Rust 寫嘅 Blender MCP，用嚟喺你部機畀已有嘅 coding agent 改場景。要 Blender 4.2 同 Claude 或其他 MCP 客戶端。最新 release 係 v0.2.3。授權係 Apache-2.0。唔會跟機畀你模型。",
   "scrolltide/ai-studio-skill": "Scrolltide 係 Claude skill，用嚟喺你部機做跟住捲動郁嘅網頁。skill 本身係 MIT。入面嘅 library 同下載素材唔可以轉售或者再分發做模板。你要自己有 Claude。最新 release 係 v1.0.0。唔會跟機畀你模型。",
   "sarvarbekabdupattoyev/dictator-win": "Dictator 係 Windows 嘅 AI agent，用嚟喺你部機操控應用程式、Chrome 同檔案。模型要你自己揀，Whisper 會另下載。安裝程式亦會下載 Hermes。最新 release 係 v0.6.1。授權係 Apache-2.0。唔會跟機畀你語言模型。",
-  "keptaduona/wickline": "Wickline 係開源嘅圖表程式，用嚟喺你部機睇股票、加密貨幣同外匯，並寫 JavaScript 策略做回測。模擬交易唔經經紀，唔會落真盤。數據來自公開來源，唔使 API key。最新 release 係 v0.1.23。授權 MIT。唔會跟機畀你模型。"
+  "keptaduona/wickline": "Wickline 係開源嘅圖表程式，用嚟喺你部機睇股票、加密貨幣同外匯，並寫 JavaScript 策略做回測。模擬交易唔經經紀，唔會落真盤。數據來自公開來源，唔使 API key。最新 release 係 v0.1.23。授權 MIT。唔會跟機畀你模型。",
+  "strands-agents/box": "Box 係 agent 沙盒，用嚟喺你部機限制已有嘅 coding agent 可以接觸嘅檔案同網絡。預設會送用量，可以關掉。只支援 Apple 晶片 macOS 15 同 Linux。最新 release 係 v0.4.0。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "b-editor/beutl": "Beutl 係影片合成同動態圖形程式，用嚟喺你部機同已有嘅 agent 一齊改時間線。主程式係 MIT。另外 Beutl.FFmpegWorker 係 GPL-3.0。最新 release 叫 v2.0.0-preview.18。唔會跟機畀你模型。"
 }
