@@ -1716,5 +1716,6 @@
   "strands-agents/box": "Box 係 agent 沙盒，用嚟喺你部機限制已有嘅 coding agent 可以接觸嘅檔案同網絡。預設會送用量，可以關掉。只支援 Apple 晶片 macOS 15 同 Linux。最新 release 係 v0.4.0。授權係 Apache-2.0。唔會跟機畀你模型。",
   "b-editor/beutl": "Beutl 係影片合成同動態圖形程式，用嚟喺你部機同已有嘅 agent 一齊改時間線。主程式係 MIT。另外 Beutl.FFmpegWorker 係 GPL-3.0。最新 release 叫 v2.0.0-preview.18。唔會跟機畀你模型。",
   "microsoft/FreeHand": "Freehand 係 agent harness，用嚟喺你部機畀你自己嘅前沿模型決定點用一個 bash 工具。弱模型用傳統 harness 會較穩。最新 tag 係 v0.1.4，GitHub 標住 pre-release。授權 MIT。唔會跟機畀你模型。",
-  "Taocrypt/MicMask": "MicMask 係 Android 本地變聲程式，用嚟喺你部手機即時轉音色，再送入其他應用嘅麥克風。要 Shizuku，唔使 Root。聲線模型要你自己導入。最新穩定 release 係 v2.1.3，之後 tag 係 pre-release。授權係 GPL-3.0。唔會跟機畀你聲線。"
+  "Taocrypt/MicMask": "MicMask 係 Android 本地變聲程式，用嚟喺你部手機即時轉音色，再送入其他應用嘅麥克風。要 Shizuku，唔使 Root。聲線模型要你自己導入。最新穩定 release 係 v2.1.3，之後 tag 係 pre-release。授權係 GPL-3.0。唔會跟機畀你聲線。",
+  "Cuongyd196/cit-voice-studio": "CIT Voice Studio 係本地嘅配音程式，用嚟喺你部機讀越南語同三十幾種語言。跟機 VieNeu 聲線係 Apache-2.0。外國聲線要另下載，Supertonic 3 係 OpenRAIL-M。最新 release 1.0.8。程式碼授權 Apache-2.0。唔會跟機畀你全部聲線。"
 }
