@@ -1718,5 +1718,8 @@
   "microsoft/FreeHand": "Freehand 係 agent harness，用嚟喺你部機畀你自己嘅前沿模型決定點用一個 bash 工具。弱模型用傳統 harness 會較穩。最新 tag 係 v0.1.4，GitHub 標住 pre-release。授權 MIT。唔會跟機畀你模型。",
   "Taocrypt/MicMask": "MicMask 係 Android 本地變聲程式，用嚟喺你部手機即時轉音色，再送入其他應用嘅麥克風。要 Shizuku，唔使 Root。聲線模型要你自己導入。最新穩定 release 係 v2.1.3，之後 tag 係 pre-release。授權係 GPL-3.0。唔會跟機畀你聲線。",
   "Cuongyd196/cit-voice-studio": "CIT Voice Studio 係本地嘅配音程式，用嚟喺你部機讀越南語同三十幾種語言。跟機 VieNeu 聲線係 Apache-2.0。外國聲線要另下載，Supertonic 3 係 OpenRAIL-M。最新 release 1.0.8。程式碼授權 Apache-2.0。唔會跟機畀你全部聲線。",
-  "VUILabsAI/Luna-Translator": "Luna Translator 係即時語音翻譯程式，用嚟喺你部機做雙語字幕同譯音。冇 API key 時社區版只係模擬。真翻譯要你自己嘅 OpenAI 或 Luna key。最新 release 係 v0.3.0。授權係 Apache-2.0。唔會跟機畀你模型。"
+  "VUILabsAI/Luna-Translator": "Luna Translator 係即時語音翻譯程式，用嚟喺你部機做雙語字幕同譯音。冇 API key 時社區版只係模擬。真翻譯要你自己嘅 OpenAI 或 Luna key。最新 release 係 v0.3.0。授權係 Apache-2.0。唔會跟機畀你模型。",
+  "SamuelZ12/research-sources": "research-sources 係畀 AI agent 用嚟讀網搜唔易見到嘅公開帖。喺你部機跑。X 搜尋、Reddit 同 TikTok 要用你自己嘅登入。登入牆同 CAPTCHA 會當錯誤。最新 release 係 v0.3.2。授權係 MIT。唔會跟機畀你模型。每日會問 PyPI 有冇新版。",
+  "brianlee0113/hire-your-mck": "hire-your-mck 係 Claude skill，用嚟喺你嘅研究或一個決定之上整簡報同來源表。你要自備 Claude。冇來源嘅數字會標問號，唔會估。最新 release 係 v1.4.0。授權係 MIT。同 McKinsey 冇從屬關係。唔會跟機畀你模型。",
+  "herimor/voxtream": "VoXtream 係串流嘅語音合成，用嚟喺你部機跟一段短提示聲講八十種語言。程式碼授權係 MIT。權重係 CC BY-NC 4.0，第一次跑先下載，唔會跟安裝包畀你。GitHub 最新 release 係 voxtream2，套件檔寫 0.3.0。未經同意唔可以克隆別人把聲。"
 }
