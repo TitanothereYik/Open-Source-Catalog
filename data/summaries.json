@@ -1721,5 +1721,6 @@
   "VUILabsAI/Luna-Translator": "Luna Translator 係即時語音翻譯程式，用嚟喺你部機做雙語字幕同譯音。冇 API key 時社區版只係模擬。真翻譯要你自己嘅 OpenAI 或 Luna key。最新 release 係 v0.3.0。授權係 Apache-2.0。唔會跟機畀你模型。",
   "SamuelZ12/research-sources": "research-sources 係畀 AI agent 用嚟讀網搜唔易見到嘅公開帖。喺你部機跑。X 搜尋、Reddit 同 TikTok 要用你自己嘅登入。登入牆同 CAPTCHA 會當錯誤。最新 release 係 v0.3.2。授權係 MIT。唔會跟機畀你模型。每日會問 PyPI 有冇新版。",
   "brianlee0113/hire-your-mck": "hire-your-mck 係 Claude skill，用嚟喺你嘅研究或一個決定之上整簡報同來源表。你要自備 Claude。冇來源嘅數字會標問號，唔會估。最新 release 係 v1.4.0。授權係 MIT。同 McKinsey 冇從屬關係。唔會跟機畀你模型。",
-  "herimor/voxtream": "VoXtream 係串流嘅語音合成，用嚟喺你部機跟一段短提示聲講八十種語言。程式碼授權係 MIT。權重係 CC BY-NC 4.0，第一次跑先下載，唔會跟安裝包畀你。GitHub 最新 release 係 voxtream2，套件檔寫 0.3.0。未經同意唔可以克隆別人把聲。"
+  "herimor/voxtream": "VoXtream 係串流嘅語音合成，用嚟喺你部機跟一段短提示聲講八十種語言。程式碼授權係 MIT。權重係 CC BY-NC 4.0，第一次跑先下載，唔會跟安裝包畀你。GitHub 最新 release 係 voxtream2，套件檔寫 0.3.0。未經同意唔可以克隆別人把聲。",
+  "Misakago/langcore-live2d-studio": "LangCore Live2D Studio 係瀏覽器嘅 Live2D 工作室，用嚟喺你部機砌角色同追蹤面容。程式碼係 AGPL-3.0，改版要開源。角色圖係 CC BY-NC-ND 4.0，唔可以商用。skill 要你自己嘅圖像模型。最新 release 係 v1.0.0。唔會跟機畀你語言模型。"
 }
