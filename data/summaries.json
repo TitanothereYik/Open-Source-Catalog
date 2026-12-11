@@ -1724,5 +1724,7 @@
   "herimor/voxtream": "VoXtream 係串流嘅語音合成，用嚟喺你部機跟一段短提示聲講八十種語言。程式碼授權係 MIT。權重係 CC BY-NC 4.0，第一次跑先下載，唔會跟安裝包畀你。GitHub 最新 release 係 voxtream2，套件檔寫 0.3.0。未經同意唔可以克隆別人把聲。",
   "Misakago/langcore-live2d-studio": "LangCore Live2D Studio 係瀏覽器嘅 Live2D 工作室，用嚟喺你部機砌角色同追蹤面容。程式碼係 AGPL-3.0，改版要開源。角色圖係 CC BY-NC-ND 4.0，唔可以商用。skill 要你自己嘅圖像模型。最新 release 係 v1.0.0。唔會跟機畀你語言模型。",
   "komako-workshop/stringers": "Stringers 係畀 coding agent 用嚟做獨立 App 嘅 skill 同命令列。喺你部機可以跑上架前檢查。程式碼係 MIT。網站嘅拆解同數據集歸 Stringers，後端唔喺呢個 repo。冇登入每日只得 8 次唯讀查詢。最新 release 係 v1.4.0。唔會跟機畀你模型。",
-  "AnnoyingC/scene-cv": "SceneCV 係可以行入去嘅三維履歷模板，用嚟喺瀏覽器展示你嘅工作。程式碼係 MIT。部分立體素材係 CC BY 4.0 或 CC0，字型係 SIL OFL。套件檔寫 0.1.0。GitHub 嘅 release 係一部短片，唔係程式版本。示範內容要你自己換。唔會跟機畀你模型。"
+  "AnnoyingC/scene-cv": "SceneCV 係可以行入去嘅三維履歷模板，用嚟喺瀏覽器展示你嘅工作。程式碼係 MIT。部分立體素材係 CC BY 4.0 或 CC0，字型係 SIL OFL。套件檔寫 0.1.0。GitHub 嘅 release 係一部短片，唔係程式版本。示範內容要你自己換。唔會跟機畀你模型。",
+  "maobao-ai/banana3-25d-parallax": "banana3-25d-parallax 係 agent skill，用嚟喺你部機將一張平面圖砌成 60fps 嘅 2.5D 視差片。拆層要你自己嘅 Nano Banana 3。渲染用 OpenCV 同 FFmpeg。授權係 MIT。GitHub 未有 release。唔會跟機畀你圖像模型。",
+  "andrewngcanton-gif/MCP-SuperAssistant-G": "MCP SuperAssistant G 係 Chrome 擴充，用嚟喺你已登入嘅 Gemini 或 AI Studio 頁面做本地改碼循環。程式碼係 GPL-3.0，上游部分係 MIT。最新 release 係 v0.3.1，套件檔寫 0.7.3。唔會跟機畀你模型。"
 }
