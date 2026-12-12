@@ -1728,5 +1728,6 @@
   "maobao-ai/banana3-25d-parallax": "banana3-25d-parallax 係 agent skill，用嚟喺你部機將一張平面圖砌成 60fps 嘅 2.5D 視差片。拆層要你自己嘅 Nano Banana 3。渲染用 OpenCV 同 FFmpeg。授權係 MIT。GitHub 未有 release。唔會跟機畀你圖像模型。",
   "andrewngcanton-gif/MCP-SuperAssistant-G": "MCP SuperAssistant G 係 Chrome 擴充，用嚟喺你已登入嘅 Gemini 或 AI Studio 頁面做本地改碼循環。程式碼係 GPL-3.0，上游部分係 MIT。最新 release 係 v0.3.1，套件檔寫 0.7.3。唔會跟機畀你模型。",
   "KettuAI/Kettu": "Kettu 係桌面程式，用嚟喺同一個視窗並排開你嘅 coding agent。主程式係 AGPL-3.0。affectUI 檔係另一套授權，只可以留喺呢個程式。plugin API 係 MIT。最新 release 係 v0.1.64，套件檔寫 0.0.0。唔會跟機畀你模型。",
-  "WilliamLiu-1997/Gaussian-Splat-Lite": "Gaussian Splat Lite 係 three.js 嘅高斯渲染，用嚟喺瀏覽器開 PLY、SPZ 同串流 LOD。支援 WebGPU 同 WebGL2。授權係 Apache-2.0。最新 release 係 v1.11.1。點雲要你自己帶。唔會跟機畀你模型。"
+  "WilliamLiu-1997/Gaussian-Splat-Lite": "Gaussian Splat Lite 係 three.js 嘅高斯渲染，用嚟喺瀏覽器開 PLY、SPZ 同串流 LOD。支援 WebGPU 同 WebGL2。授權係 Apache-2.0。最新 release 係 v1.11.1。點雲要你自己帶。唔會跟機畀你模型。",
+  "yungSNAT/reformed-agent": "Reformed Agent 係 Rust 嘅 agent harness，用嚟喺你部機跑終端同 gateway。佢係 Hermes 嘅移植，同 Nous 嗰個 repo 唔係同一個。授權係 MIT。最新 release 係 v0.22.0，未有桌面程式。可自備 key 或本地。唔會跟機畀你模型。"
 }
