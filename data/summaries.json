@@ -1731,5 +1731,6 @@
   "WilliamLiu-1997/Gaussian-Splat-Lite": "Gaussian Splat Lite 係 three.js 嘅高斯渲染，用嚟喺瀏覽器開 PLY、SPZ 同串流 LOD。支援 WebGPU 同 WebGL2。授權係 Apache-2.0。最新 release 係 v1.11.1。點雲要你自己帶。唔會跟機畀你模型。",
   "yungSNAT/reformed-agent": "Reformed Agent 係 Rust 嘅 agent harness，用嚟喺你部機跑終端同 gateway。佢係 Hermes 嘅移植，同 Nous 嗰個 repo 唔係同一個。授權係 MIT。最新 release 係 v0.22.0，未有桌面程式。可自備 key 或本地。唔會跟機畀你模型。",
   "sno-ai/agent-skills": "Sno 嘅 agent skills 用嚟喺你已有嘅 coding agent 做交叉審查同交接。同 addyosmani 嗰套唔係同一個 repo。你要自備 agent。授權係 Apache-2.0。最新 release 係 v1.3.0。唔會跟機畀你模型。",
-  "MobiusQuant/MobiusDM-Console": "MobiusDM Console 係量化研究台，用嚟喺你部機睇加密貨幣嘅 K 線同模型推理。程式碼係 Apache-2.0。4B 權重要另下載，專案話權重都係 Apache-2.0。最新 release 係 v1.1.0。唔會落實盤單。唔會跟機畀你模型。"
+  "MobiusQuant/MobiusDM-Console": "MobiusDM Console 係量化研究台，用嚟喺你部機睇加密貨幣嘅 K 線同模型推理。程式碼係 Apache-2.0。4B 權重要另下載，專案話權重都係 Apache-2.0。最新 release 係 v1.1.0。唔會落實盤單。唔會跟機畀你模型。",
+  "fourzkw/dsh-drawai": "DrawAI 係 DeepSeek Harness 嘅畫布插件，用嚟喺你已有嘅 DSH 入面畫圖、做動畫同剪片。程式碼係 MIT。字型同素材包有自己嘅授權。套件檔寫 0.5.4。GitHub 嘅 release 係素材包，唔係程式版本。唔會跟機畀你模型。"
 }
