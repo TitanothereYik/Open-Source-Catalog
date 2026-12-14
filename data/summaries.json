@@ -1734,5 +1734,8 @@
   "MobiusQuant/MobiusDM-Console": "MobiusDM Console 係量化研究台，用嚟喺你部機睇加密貨幣嘅 K 線同模型推理。程式碼係 Apache-2.0。4B 權重要另下載，專案話權重都係 Apache-2.0。最新 release 係 v1.1.0。唔會落實盤單。唔會跟機畀你模型。",
   "fourzkw/dsh-drawai": "DrawAI 係 DeepSeek Harness 嘅畫布插件，用嚟喺你已有嘅 DSH 入面畫圖、做動畫同剪片。程式碼係 MIT。字型同素材包有自己嘅授權。套件檔寫 0.5.4。GitHub 嘅 release 係素材包，唔係程式版本。唔會跟機畀你模型。",
   "anhao/ai-pose-gallery-zh": "AI 角色參考台係畫圖嘅參考同合成程式，用嚟喺瀏覽器睇姿勢、服裝同人像，再交俾你自己嘅 API 或本機 ComfyUI。程式碼係 MIT。圖片同數據唔喺 MIT 入面。套件檔寫 2.0.0。GitHub 未有 release。預設開住安全模式。唔會跟機畀你模型。",
-  "kaomei/explainer-video": "Explainer Video 係一套 skill 同命令列，用嚟喺你已有嘅 coding agent 用 Three.js 同 Canvas 寫解說片。風格係程式重畫，唔係原片。程式碼係 MIT。套件檔寫 4.0.0。GitHub 未有 release。唔會跟機畀你模型。"
+  "kaomei/explainer-video": "Explainer Video 係一套 skill 同命令列，用嚟喺你已有嘅 coding agent 用 Three.js 同 Canvas 寫解說片。風格係程式重畫，唔係原片。程式碼係 MIT。套件檔寫 4.0.0。GitHub 未有 release。唔會跟機畀你模型。",
+  "mikutyan4/P-Accept": "P-Accept 係一套 skill 同本地介面，用嚟喺你部機估一篇 AI 論文嘅收錄機會。數字只係估計，唔係評審結果。你要自備模型。授權係 MIT。套件檔寫 3.0.0。GitHub 未有 release。唔會跟機畀你模型。",
+  "CodebuffAI/freebuff": "Freebuff 係 coding agent，用嚟喺桌面、終端同瀏覽器寫程式。模型由佢哋嘅服務提供，唔使 API key。部分模型會用數據做廣告、訓練同轉售。程式碼係 Apache-2.0。最新 tag v1.0.420-beta.185 係 pre-release。唔會跟機畀你模型。",
+  "inikolax/remiqora": "Remiqora 係本地嘅音樂工作室，用嚟喺你部機做文字生音樂、分軌同編曲。程式碼係 MIT。YuE2 權重係 CC BY-NC 4.0，要另下載。ACE Music 有額外商業條款。GitHub 最新 release 係 v0.8.1，標成 pre-release。唔會跟機畀你模型。"
 }
