@@ -1739,5 +1739,7 @@
   "CodebuffAI/freebuff": "Freebuff 係 coding agent，用嚟喺桌面、終端同瀏覽器寫程式。模型由佢哋嘅服務提供，唔使 API key。部分模型會用數據做廣告、訓練同轉售。程式碼係 Apache-2.0。最新 tag v1.0.420-beta.185 係 pre-release。唔會跟機畀你模型。",
   "inikolax/remiqora": "Remiqora 係本地嘅音樂工作室，用嚟喺你部機做文字生音樂、分軌同編曲。程式碼係 MIT。YuE2 權重係 CC BY-NC 4.0，要另下載。ACE Music 有額外商業條款。GitHub 最新 release 係 v0.8.1，標成 pre-release。唔會跟機畀你模型。",
   "blotato/contentskills": "ContentSkills 係一套 skill，用嚟喺你已有嘅 coding agent 做短片，再喺本機網頁睇同改。你要自備 agent。要 Node、FFmpeg，本地聲線要用 uv。授權係 MIT。最新 release 係 v1.0.0。唔會跟機畀你模型。",
-  "inkeep/open-knowledge": "OpenKnowledge 係本地 Markdown 編輯器，用嚟喺你部機寫筆記同知識庫，並排用你已有嘅 coding agent。授權係 GPL-3.0 或之後。GitHub 最新 tag 係 v0.90.0-cloud.29200，標成 pre-release。唔會跟機畀你模型。"
+  "inkeep/open-knowledge": "OpenKnowledge 係本地 Markdown 編輯器，用嚟喺你部機寫筆記同知識庫，並排用你已有嘅 coding agent。授權係 GPL-3.0 或之後。GitHub 最新 tag 係 v0.90.0-cloud.29200，標成 pre-release。唔會跟機畀你模型。",
+  "pollinations/pollinations": "Pollinations 係生成平台嘅開源程式，用嚟喺 API、CLI 同 MCP 出圖同文字。經佢哋 API 要按量付費。你可以帶自己嘅模型。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
+  "prakharsr/audiobook-creator": "Audiobook Creator 用嚟喺你部機將書做成有聲書，角色可以分聲。要你自己嘅 LLM，TTS 要另跑 Qwen3、Kokoro 或 Orpheus。授權係 GPL-3.0。最新 release 係 v3.0。唔會跟機畀你模型。"
 }
