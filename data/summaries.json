@@ -1750,5 +1750,6 @@
   "OpenSenseNova/SenseNova-Realita": "SenseNova-Realita 係本地推論 runtime，用嚟喺你部 Linux 機即時生成數碼人嘅聲同影片。程式碼係 Apache-2.0。權重要自己下載，權重牌照同程式分開。預設要四張 Hopper GPU。套件檔寫 1.0.0。GitHub 未有 release。唔會跟機畀你模型。",
   "NVIDIA/SkillEvaluator": "SkillEvaluator 係檢查 agent skill 嘅框架，用嚟喺你部機同 CI 量度 skill 質素同安全。第一層唔使 LLM key。全層要 NVIDIA Build 嘅 API key。授權係 Apache-2.0。GitHub 有正式版 v1.4.0。唔會跟機畀你模型。",
   "HKUDS/Game-Anything": "Game-Anything 係遊戲製作 harness，用嚟喺你已有嘅 coding agent 把學習目標變成瀏覽器遊戲。會下載 Chromium 畀 agent 截圖。授權係 MIT。GitHub 有正式版 v0.1.3。唔會跟機畀你模型。",
-  "zju3dv/INTACT-JEPA": "INTACT-JEPA 係世界模型嘅訓練程式，用嚟喺你部 CUDA 機學目標對應動作，唔使大範圍搜動作。權重同 LeWM 數據要自己放好，腳本唔會自動下載。授權係 MIT。GitHub 未有 release。CPU 安裝只係檢查，唔會跟機畀你模型。"
+  "zju3dv/INTACT-JEPA": "INTACT-JEPA 係世界模型嘅訓練程式，用嚟喺你部 CUDA 機學目標對應動作，唔使大範圍搜動作。權重同 LeWM 數據要自己放好，腳本唔會自動下載。授權係 MIT。GitHub 未有 release。CPU 安裝只係檢查，唔會跟機畀你模型。",
+  "darrenprx/lolPing": "lolPing 係桌面 ping 程式，用嚟喺你個畫面標位置，畀房間朋友或者你自己嘅模型答。發問會傳該位置嘅畫面去供應商。程式碼係 MIT。圖示同聲效係 Riot 嘅，唔包喺 MIT。要你自己嘅 key 或者本地模型。Linux 未有 AI 隊友。正式版 v0.6.1。唔會跟機畀你模型。"
 }
