@@ -1746,5 +1746,7 @@
   "abhinavxd/libredesk": "LibreDesk 係自託管客服台，用嚟喺你部機收電郵、即時對話同 WhatsApp。AI 回覆要用你自己嘅知識庫同模型。授權係 AGPL-3.0。最新 release 係 v2.10.0。唔會跟機畀你模型。",
   "walidboulanouar/freefall": "FreeFall 係 macOS 嘅語音同畫面 agent，用嚟喺你部機用聲控制滑鼠同畫面。你要自備任何模型。授權係 MIT。套件檔寫 0.1.0。GitHub 未有 release。唔會跟機畀你模型。",
   "cayden970207/nb3-pixel-character-craft": "nb3-pixel-character-craft 係 agent skill，用嚟喺你已有嘅圖像模型整像素角色圖。人偶同樣本係 CC0，程式碼係 MIT。要你自己嘅 Nano Banana 3。GitHub 未有 release。唔會跟機畀你模型。",
-  "TubeLabHQ/youtube-research-skills": "YouTube Research Skills 係 skill，用嚟喺你已有嘅 agent 做 YouTube 研究。要連 TubeLab 嘅 MCP，第一次開 OAuth。Cursor 要用 Pro API key。授權係 MIT。套件檔寫 0.1.0。未有 release。唔會跟機畀你模型。"
+  "TubeLabHQ/youtube-research-skills": "YouTube Research Skills 係 skill，用嚟喺你已有嘅 agent 做 YouTube 研究。要連 TubeLab 嘅 MCP，第一次開 OAuth。Cursor 要用 Pro API key。授權係 MIT。套件檔寫 0.1.0。未有 release。唔會跟機畀你模型。",
+  "OpenSenseNova/SenseNova-Realita": "SenseNova-Realita 係本地推論 runtime，用嚟喺你部 Linux 機即時生成數碼人嘅聲同影片。程式碼係 Apache-2.0。權重要自己下載，權重牌照同程式分開。預設要四張 Hopper GPU。套件檔寫 1.0.0。GitHub 未有 release。唔會跟機畀你模型。",
+  "NVIDIA/SkillEvaluator": "SkillEvaluator 係檢查 agent skill 嘅框架，用嚟喺你部機同 CI 量度 skill 質素同安全。第一層唔使 LLM key。全層要 NVIDIA Build 嘅 API key。授權係 Apache-2.0。GitHub 有正式版 v1.4.0。唔會跟機畀你模型。"
 }
