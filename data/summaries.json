@@ -1761,5 +1761,6 @@
   "TiElixir/blender-anything": "blender-anything 係 agent skill，用嚟喺你部機由手機影片重建實景。要 Blender 5、ffmpeg 同你已有嘅 coding agent。Agent 會睇到畫面。量度同估計會分開標。授權係 MIT。只有預發布 v0.1.0-beta。唔會跟機畀你模型。",
   "agentnativeinc/v2": "v2 係影片專案嘅版本工具，用嚟喺你部機保存 coding agent 每次改動。畫面同音樂唔入 git，要另外存。要 git 同 ffmpeg。推上去會上傳到 v2.video。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
   "Aenvo/MuseLink": "MuseLink 係桌面程式，用嚟喺你部機透過 Muse 官方連接器調度本地 coding agent。每步要你批准，唔會掂你嘅帳號。要你自己有 Muse。授權係 MIT。GitHub 有正式版 v0.7.0。唔會跟機畀你模型。",
-  "FinancePy-Org/FinancePy": "FinancePy 係 Python 庫，用嚟喺你部機計債券、期權同其他衍生工具嘅價錢同風險。你要自己畀市場數據。佢唔會落單。授權係 GPL-3.0。套件檔同正式版都係 v1.1.3。唔會跟機畀你模型。"
+  "FinancePy-Org/FinancePy": "FinancePy 係 Python 庫，用嚟喺你部機計債券、期權同其他衍生工具嘅價錢同風險。你要自己畀市場數據。佢唔會落單。授權係 GPL-3.0。套件檔同正式版都係 v1.1.3。唔會跟機畀你模型。",
+  "danielwh2/ply2d": "ply2d 係 2.5D 像素引擎，用嚟喺你部機用普通 2D canvas 畫假立體，唔使 WebGL。另外有一個 coding agent 嘅 skill。授權係 MIT。套件檔同正式版都係 v0.1.1。唔會跟機畀你模型。"
 }
