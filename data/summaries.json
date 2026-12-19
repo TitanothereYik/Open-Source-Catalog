@@ -1766,5 +1766,9 @@
   "EschatiaLabs/localdive": "localdive 係本地桌面 agent，用嚟喺你部機用聲控制畫面。要 Ollama 0.12.11。模型要自己下載，權重牌照同 Apache-2.0 嘅程式分開。GitHub 有正式版 v0.2.3。唔會跟機畀你模型。",
   "voyager-so/physika": "Physika 係 Blender 嘅物理引擎，用嚟喺你部機做剛體、破碎同破壞，亦有 agent skill。引擎係 MIT 或者 Apache-2.0，外掛係 GPL-3.0。要 Blender 4.5。正式版 v0.2.1。唔會跟機畀你模型。",
   "gosuda/The-Dalcom-Skills": "The Dalcom Skills 係一套 skill，用嚟喺你已有嘅 coding agent 按不變條件改程式，再睇證據先至發佈。倉庫寫有 320 個 skill。授權係 Apache-2.0。GitHub 未有 release。唔會跟機畀你模型。",
-  "Agenta-AI/agenta": "Agenta 係團隊工作區，用嚟喺你部機整 agent 同自動化。核心係 MIT。企業功能要付費授權。要你自己嘅模型。GitHub 有正式版 v0.133.7。唔會跟機畀你模型。"
+  "Agenta-AI/agenta": "Agenta 係團隊工作區，用嚟喺你部機整 agent 同自動化。核心係 MIT。企業功能要付費授權。要你自己嘅模型。GitHub 有正式版 v0.133.7。唔會跟機畀你模型。",
+  "ZSeven-W/craft-flow": "Craft Flow 係 Antigravity 嘅創作工作室，用嚟喺你部機用自己嘅 Google Flow 額度生成圖同影片。唔使 API key。Mac 正式版 v0.5.6，Windows 仲係預覽。授權係 MIT。唔會跟機畀你模型。",
+  "mirabase/mirabase": "Mirabase 係 agent 嘅上下文系統，用嚟喺你部機自己架，畀人同 agent 共用有版本嘅檔案。要你自己嘅 agent。授權係 Apache-2.0。GitHub 有正式版 v0.11.7。唔會跟機畀你模型。",
+  "Moh4696/open-3d-skills": "open-3d-skills 係 9 個 skill，用嚟喺你已有嘅 coding agent 整 3D 網站、捲動影片同透明片。要 three.js 同瀏覽器檢查。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
+  "inclusionAI/CodeWorldModel": "CodeWorldModel 係影片生成程式，用嚟喺你部機按輸入嘅代理畫面生成可控影片。權重要自己下載，倉庫冇包。服務要八張 GPU。授權係 Apache-2.0。GitHub 未有 release。唔會跟機畀你模型。"
 }
