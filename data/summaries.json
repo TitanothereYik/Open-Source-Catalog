@@ -1777,5 +1777,10 @@
   "zju3dv/SADL": "SADL 係世界模型嘅訓練程式，用嚟喺你部 CUDA 機訓練同評估 LeWM 同 INTACT。權重同數據喺 Hugging Face，要自己下載。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
   "Prithvi-Web/cinematic-city-blender": "Cinematic City 係 Blender 嘅城市鏡頭，用嚟喺你部機用程式砌曼哈頓，亦有 skill 同製作指南。要 Blender 同顯示卡。同樣效果要用高強度嘅 Claude。授權係 MIT。正式版 v1.0。唔會跟機畀你模型。",
   "chen9965/shift": "Shift 係 coding agent 框架，用嚟喺你部機同時跑幾個修補，再比較差異。要你已有嘅 Claude Code、Codex 或者終端。授權係 MIT。套件檔同正式版都係 v0.3.0。唔會跟機畀你模型。",
-  "MassLab-SII/WorldAAKit": "WorldAAKit 係世界模型嘅評測工具，用嚟喺你部機測視覺、影片生成同機械人控制。要 Python 3.10，權重自己畀。授權係 Apache-2.0。套件檔寫 0.1.0。GitHub 未有 release。唔會跟機畀你模型。"
+  "MassLab-SII/WorldAAKit": "WorldAAKit 係世界模型嘅評測工具，用嚟喺你部機測視覺、影片生成同機械人控制。要 Python 3.10，權重自己畀。授權係 Apache-2.0。套件檔寫 0.1.0。GitHub 未有 release。唔會跟機畀你模型。",
+  "rustyardorg/rustyard": "Rustyard 係 Rust 程式嘅商店同套件管理，用嚟喺你部機安裝程式，亦有 MCP 畀 agent。授權係 MIT。套件檔寫 0.41.3，GitHub 最新正式版係 v0.41.2。唔會跟機畀你模型。",
+  "igorsyrbu/openboard": "OpenBoard 係本地嘅專案管理，用嚟喺你部機用看板整理工作，亦有 CLI 同 MCP。資料留喺你部機，唔使帳號。授權係 MIT。GitHub 有正式版 v0.2.0。唔會跟機畀你模型。",
+  "nyosegawa/irodori-cpu": "irodori-cpu 係 CPU 語音運行器，用嚟喺你部機跑 Irodori-TTS。第一次用會下載模型，大約 1.7 GB。模型卡禁止未經同意模仿人聲。授權係 Apache-2.0 嘅程式。正式版 v0.2.1。唔會跟機畀你模型。",
+  "Carm1ne6/quant-strategies": "quant-strategies 係 34 個 skill，用嚟喺你已有嘅 coding agent 跑對沖基金策略同數據機械人。預設紙上交易，未滿 100 單同未打 GO LIVE 唔會落真單。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
+  "huggingface/diffusers.js": "Diffusers.js 係瀏覽器嘅生成庫，用嚟喺你部機用 WebGPU 生成圖、影片同音樂。權重要自己由 Hugging Face 下載。授權係 Apache-2.0。套件檔寫 0.0.1-preview.2，係預覽。GitHub 未有 release。唔會跟機畀你模型。"
 }
