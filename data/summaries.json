@@ -1775,5 +1775,7 @@
   "StanislavV01/pdfctx": "pdfctx 係文件檢索 MCP，用嚟喺你部機畀 agent 搜 PDF、Word 同簡報。索引唔使模型，亦唔使 API key。答問題嘅 agent 要你自己嘅模型。授權係 MIT。正式版 v0.4.1。唔會跟機畀你模型。",
   "Bndrwe/bob": "Bob 係畀 AI agent 用嘅 3D 引擎，用嚟喺你部機建模、打燈同渲染。Linux 直接跑，Mac 同 Windows 要用 Docker 或 WSL。授權係 MIT。GitHub 有正式版 v0.1.4。唔會跟機畀你模型。",
   "zju3dv/SADL": "SADL 係世界模型嘅訓練程式，用嚟喺你部 CUDA 機訓練同評估 LeWM 同 INTACT。權重同數據喺 Hugging Face，要自己下載。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
-  "Prithvi-Web/cinematic-city-blender": "Cinematic City 係 Blender 嘅城市鏡頭，用嚟喺你部機用程式砌曼哈頓，亦有 skill 同製作指南。要 Blender 同顯示卡。同樣效果要用高強度嘅 Claude。授權係 MIT。正式版 v1.0。唔會跟機畀你模型。"
+  "Prithvi-Web/cinematic-city-blender": "Cinematic City 係 Blender 嘅城市鏡頭，用嚟喺你部機用程式砌曼哈頓，亦有 skill 同製作指南。要 Blender 同顯示卡。同樣效果要用高強度嘅 Claude。授權係 MIT。正式版 v1.0。唔會跟機畀你模型。",
+  "chen9965/shift": "Shift 係 coding agent 框架，用嚟喺你部機同時跑幾個修補，再比較差異。要你已有嘅 Claude Code、Codex 或者終端。授權係 MIT。套件檔同正式版都係 v0.3.0。唔會跟機畀你模型。",
+  "MassLab-SII/WorldAAKit": "WorldAAKit 係世界模型嘅評測工具，用嚟喺你部機測視覺、影片生成同機械人控制。要 Python 3.10，權重自己畀。授權係 Apache-2.0。套件檔寫 0.1.0。GitHub 未有 release。唔會跟機畀你模型。"
 }
