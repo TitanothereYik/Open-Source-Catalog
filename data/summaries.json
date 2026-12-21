@@ -1784,5 +1784,8 @@
   "Carm1ne6/quant-strategies": "quant-strategies 係 34 個 skill，用嚟喺你已有嘅 coding agent 跑對沖基金策略同數據機械人。預設紙上交易，未滿 100 單同未打 GO LIVE 唔會落真單。授權係 MIT。GitHub 未有 release。唔會跟機畀你模型。",
   "huggingface/diffusers.js": "Diffusers.js 係瀏覽器嘅生成庫，用嚟喺你部機用 WebGPU 生成圖、影片同音樂。權重要自己由 Hugging Face 下載。授權係 Apache-2.0。套件檔寫 0.0.1-preview.2，係預覽。GitHub 未有 release。唔會跟機畀你模型。",
   "NousResearch/hermes-agent-self-evolution": "Hermes Agent Self-Evolution 係研究工具，用嚟喺你部機改 Hermes 嘅 skill 同提示，再用未見過嘅題目檢查。離線例子唔使模型。真正進化要你自己嘅 API。授權係 MIT。套件檔寫 0.1.0。GitHub 未有 release。唔會跟機畀你模型。",
-  "EverMind-AI/EverOS": "EverOS 係本地優先嘅記憶系統，用嚟喺你部機畀你已有嘅 agent 共用 Markdown 記憶。本地服務最少要一個 OpenRouter API key。亦可以用 EverOS Cloud。授權係 Apache-2.0。套件檔同正式版都係 v1.8.0。唔會跟機畀你模型。"
+  "EverMind-AI/EverOS": "EverOS 係本地優先嘅記憶系統，用嚟喺你部機畀你已有嘅 agent 共用 Markdown 記憶。本地服務最少要一個 OpenRouter API key。亦可以用 EverOS Cloud。授權係 Apache-2.0。套件檔同正式版都係 v1.8.0。唔會跟機畀你模型。",
+  "cloudspannerecosystem/spannercg": "SpannerCG 係團隊共用嘅程式碼圖譜，用嚟畀 coding agent 查來源同呼叫路徑。平台組先索引上 Spanner，工程師再用插件或 MCP 讀圖。可以喺本機用 Spanner Omni 試。要 Node 22.16。最新 tag 係 v0.1.19。MIT。唔會畀你模型。",
+  "OthersideAI/self-operating-computer": "Self-Operating Computer 係電腦操作框架，用嚟畀多模態模型睇截圖，再決定滑鼠同鍵盤。預設要你自己嘅 OpenAI 金鑰。喺 Mac 要開螢幕錄影同輔助使用權限。最新 release 係 v1.5.8。MIT。佢用現成模型，唔會自己訓練，亦唔會畀你模型。",
+  "flymuxdotdev/suno2api-go": "Suno2API 係非官方嘅閘道，用嚟將多個 Suno 帳戶收成 API 同 MCP。Suno 本身唔係開源。你要自備帳戶同 cookie，作者話可能違反條款。要 PostgreSQL 同 Redis，可喺 Docker 跑。最新係 v0.1.0-rc.35。Apache-2.0。唔會畀你模型。"
 }
