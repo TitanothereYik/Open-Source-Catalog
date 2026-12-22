@@ -1787,5 +1787,9 @@
   "EverMind-AI/EverOS": "EverOS 係本地優先嘅記憶系統，用嚟喺你部機畀你已有嘅 agent 共用 Markdown 記憶。本地服務最少要一個 OpenRouter API key。亦可以用 EverOS Cloud。授權係 Apache-2.0。套件檔同正式版都係 v1.8.0。唔會跟機畀你模型。",
   "cloudspannerecosystem/spannercg": "SpannerCG 係團隊共用嘅程式碼圖譜，用嚟畀 coding agent 查來源同呼叫路徑。平台組先索引上 Spanner，工程師再用插件或 MCP 讀圖。可以喺本機用 Spanner Omni 試。要 Node 22.16。最新 tag 係 v0.1.19。MIT。唔會畀你模型。",
   "OthersideAI/self-operating-computer": "Self-Operating Computer 係電腦操作框架，用嚟畀多模態模型睇截圖，再決定滑鼠同鍵盤。預設要你自己嘅 OpenAI 金鑰。喺 Mac 要開螢幕錄影同輔助使用權限。最新 release 係 v1.5.8。MIT。佢用現成模型，唔會自己訓練，亦唔會畀你模型。",
-  "flymuxdotdev/suno2api-go": "Suno2API 係非官方嘅閘道，用嚟將多個 Suno 帳戶收成 API 同 MCP。Suno 本身唔係開源。你要自備帳戶同 cookie，作者話可能違反條款。要 PostgreSQL 同 Redis，可喺 Docker 跑。最新係 v0.1.0-rc.35。Apache-2.0。唔會畀你模型。"
+  "flymuxdotdev/suno2api-go": "Suno2API 係非官方嘅閘道，用嚟將多個 Suno 帳戶收成 API 同 MCP。Suno 本身唔係開源。你要自備帳戶同 cookie，作者話可能違反條款。要 PostgreSQL 同 Redis，可喺 Docker 跑。最新係 v0.1.0-rc.35。Apache-2.0。唔會畀你模型。",
+  "gmidave/ai-motion-studio": "AI Motion Studio 係畀 coding agent 用嘅工具箱，用嚟按鏡頭揀 Remotion、Three.js 同 Blender。倉入面有 6 個 skill，可以喺你部機先裝核心工具。部分工具要 GPU，上游授權各自唔同。冇 release。工具箱係 MIT。唔會畀你模型。",
+  "HyunSeob/droidpod": "DroidPod 可以喺後備 Android 手機做 MCP 伺服器，用嚟畀 agent 開 app、睇畫面同回覆通知。要 Android 9、Tailscale 同輔助使用權限。唔使 root。預設 Funnel 會暴露上網。最新係 v0.12.0。MIT。只放你肯畀 agent 用嘅帳戶。",
+  "fahniazz/shorts-studio-skills": "Shorts Studio 係做短片嘅 skill，用嚟喺 Claude Code、Codex 或 Gemini CLI 出直式短片。畫面用 three.js 同 Remotion 喺你部機渲染。要 Git 同 Node.js 20。Linux 未試過。最新係 v0.1.0。MIT。唔會畀你模型。",
+  "BYTEX-TRADE/bytex": "BYTEX 係 .NET 交易引擎，用嚟將同一套策略放喺回測、模擬同實盤跑。支援 Binance、Bybit、OKX 等加密貨幣交易所。實盤要你自己嘅交易所帳戶，場地適配器仍然係 beta。唔保證賺錢。最新 tag 係 v1.0.1。Apache-2.0。呢個唔係投資建議，亦唔會畀你保證回報。"
 }
