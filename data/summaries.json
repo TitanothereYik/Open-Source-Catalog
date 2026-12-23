@@ -1795,5 +1795,9 @@
   "codeWithNitish01/OpenUltron": "Open Ultron 係你自己嘅語音助手，用嚟聽你講嘢，再開 Pilot 撳滑鼠或觸控。可以喺 Windows 或 Android 用。離線可用 Ollama。危險動作會先問你。PC 要 uv 同 Node 22。Android 係測試版。最新係 v1.1.0。Apache-2.0。唔會畀你模型。",
   "githubnext/pdd-kit": "PDD Kit 係畀 coding agent 用嘅形式驗證技能同工具，用嚟寫規格、出證明同檢查程式。證明只覆蓋規格入面嘅規則，規格寫錯就唔保證啱。可以喺 Claude Code 等 agent 用。而家係研究原型。要 Node.js。最新係 0.0.17。MIT。唔會畀你模型。",
   "hridaya423/kelvin": "Kelvin 係開源嘅 PCB 編輯器，用嚟打開同儲存 KiCad 10 項目。可以喺同一個視窗睇原理圖、電路板同 3D。附 MCP，Review 模式會先畀你批改動。而家係 0.2.1 beta。GPL-3.0。唔會代替工廠出板。",
-  "CharlieDreemur/Anyone3D": "Anyone3D 係 agent skill，用嚟將一張人像變成 Blender 入面可改表情嘅 3D 頭。表情圖要先經你批准。Tripo 或 Meshy 要你自己嘅 API 金鑰，亦可以喺本機做近似頭。要 Python 3.10 同 Blender。冇軟件 release。MIT。唔會畀你模型。"
+  "CharlieDreemur/Anyone3D": "Anyone3D 係 agent skill，用嚟將一張人像變成 Blender 入面可改表情嘅 3D 頭。表情圖要先經你批准。Tripo 或 Meshy 要你自己嘅 API 金鑰，亦可以喺本機做近似頭。要 Python 3.10 同 Blender。冇軟件 release。MIT。唔會畀你模型。",
+  "OneBoxCream/DyLoMo-DiT": "DyLoMo-DiT 係圖像生成模型嘅官方實作，用嚟做 ImageNet 抽樣同文字出圖。程式 Apache-2.0，權重係 CC BY-NC。權重要另外下載，可以喺 Hugging Face 攞。要 Python 3.12 同 PyTorch。冇 GitHub release。唔會跟倉畀你權重。",
+  "botpress/botpress": "Botpress 呢個倉係雲端客服 agent 嘅整合、SDK、CLI 同插件，用嚟寫 bot 同接外部服務。託管平台本身唔喺呢個倉。要 Node.js 同 pnpm。授權係 MIT。唔會畀你模型，亦唔會自動幫你開雲端帳戶。",
+  "xingkongliang/skills-manager": "Skills Manager 係桌面程式，用嚟管理同同步 Claude Code、Codex、Cursor 等工具嘅 agent skill。可以喺 macOS、Windows 同 Linux 裝。最新係 v1.48.0。MIT。佢係管理工具，唔會自己寫 skill，亦唔會畀你模型。",
+  "leaferjs/leafer-ui": "LeaferJS 係 Canvas 引擎，用嚟做可互動、可編輯嘅圖形介面，例如無限畫布同白板。可以喺網頁用。最新 release 係 v2.3.5。MIT。佢唔係影片模型，亦唔會畀你出片模型。"
 }
