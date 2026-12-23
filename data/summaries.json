@@ -1800,5 +1800,6 @@
   "botpress/botpress": "Botpress 呢個倉係雲端客服 agent 嘅整合、SDK、CLI 同插件，用嚟寫 bot 同接外部服務。託管平台本身唔喺呢個倉。要 Node.js 同 pnpm。授權係 MIT。唔會畀你模型，亦唔會自動幫你開雲端帳戶。",
   "xingkongliang/skills-manager": "Skills Manager 係桌面程式，用嚟管理同同步 Claude Code、Codex、Cursor 等工具嘅 agent skill。可以喺 macOS、Windows 同 Linux 裝。最新係 v1.48.0。MIT。佢係管理工具，唔會自己寫 skill，亦唔會畀你模型。",
   "leaferjs/leafer-ui": "LeaferJS 係 Canvas 引擎，用嚟做可互動、可編輯嘅圖形介面，例如無限畫布同白板。可以喺網頁用。最新 release 係 v2.3.5。MIT。佢唔係影片模型，亦唔會畀你出片模型。",
-  "kevintngo/handcraft": "Handcraft 係一套雙手動畫庫，用嚟喺瀏覽器預覽同匯出 64 段 60 fps 手部動作。可以喺 Blender 5.2 或 Unreal Engine 5.9 用。要先按自己嘅角色同道具尺寸去套。冇 GitHub release。MIT。唔會畀你模型。"
+  "kevintngo/handcraft": "Handcraft 係一套雙手動畫庫，用嚟喺瀏覽器預覽同匯出 64 段 60 fps 手部動作。可以喺 Blender 5.2 或 Unreal Engine 5.9 用。要先按自己嘅角色同道具尺寸去套。冇 GitHub release。MIT。唔會畀你模型。",
+  "google/GNM": "GNM 係 Google 嘅人體參數模型，用嚟由相片或影片擬合三維人頭，亦可以調身份、表情同姿勢。而家有 GNM Head，同埋預覽版 GNM Body。預測權重第一次用會下載，可以喺本機跑。要 Python 3.12。冇 GitHub release。Apache-2.0。唔會畀你通用三維模型。"
 }

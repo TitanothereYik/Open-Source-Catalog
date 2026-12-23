@@ -1,6 +1,6 @@
 {
   "title": "Open Source Catalog",
-  "updated_at": "2026-12-23T20:52:40+08:00",
+  "updated_at": "2026-12-23T21:14:41+08:00",
   "base_url": "https://titanothereyik.github.io/Open-Source-Catalog/",
   "projects": [
     {
@@ -52196,6 +52196,33 @@
       "paper_title": "",
       "paper_url": "",
       "added_at": "2026-12-23T20:52:40+08:00"
+    },
+    {
+      "id": "github:google/gnm",
+      "type": "github",
+      "category": "image-to-3d",
+      "name": "GNM",
+      "full_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "homepage": "https://google.github.io/GNM/",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "summary": "GNM 係 Google 嘅人體參數模型，用嚟由相片或影片擬合三維人頭，亦可以調身份、表情同姿勢。而家有 GNM Head，同埋預覽版 GNM Body。預測權重第一次用會下載，可以喺本機跑。要 Python 3.12。冇 GitHub release。Apache-2.0。唔會畀你通用三維模型。",
+      "summary_en": "GNM is Google's parametric human model. It fits a 3D head from a photo or video, and you can control identity, expression, and pose. The release includes GNM Head and a preview of GNM Body. Prediction checkpoints download on first use and can run locally. It needs Python 3.12. There is no GitHub release. The license is Apache-2.0. It is not a general 3D model for arbitrary objects.",
+      "summary_locked": true,
+      "stars": 8720,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "archived": false,
+      "pushed_at": "2026-12-22",
+      "paper_title": "",
+      "paper_url": "",
+      "added_at": "2026-12-23T21:14:41+08:00"
     }
   ],
   "papers": [
@@ -52271,7 +52298,7 @@
     }
   ],
   "last_new_ids": [
-    "github:kevintngo/handcraft"
+    "github:google/gnm"
   ],
   "rate_limit": {
     "used": 4000,
