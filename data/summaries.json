@@ -1804,5 +1804,8 @@
   "google/GNM": "GNM 係 Google 嘅人體參數模型，用嚟由相片或影片擬合三維人頭，亦可以調身份、表情同姿勢。而家有 GNM Head，同埋預覽版 GNM Body。預測權重第一次用會下載，可以喺本機跑。要 Python 3.12。冇 GitHub release。Apache-2.0。唔會畀你通用三維模型。",
   "zhu-j-faceonlive/Chotu-TTS": "Chotu-TTS 係約 1 MB 嘅英文串流語音模型，用嚟喺 CPU 或瀏覽器離線出聲。只有英文，八把固定聲，唔可以複製人聲，亦冇廣東話。模型跟倉一齊畀。要 Python 3.10。冇 GitHub release。Apache-2.0。",
   "TalyxTerminal/TalyxTerminal": "TalyxTerminal 係本機嘅金融終端，用嚟睇圖、做量化回測同開 AI agent。而家只可以喺 Windows x64 用，要 Python 3.13。實盤落單仲未有。最新 release 係 v0.3.90。Apache-2.0。唔係投資建議，亦唔會畀你保證回報。",
-  "kuaifan/dootask": "DooTask 係可自己架嘅團隊工作台，用嚟管看板、甘特圖、加密聊天同協同文件，仲有 AI 員工同 MCP。可以喺 Docker 跑。最新 release 係 v1.13.0。AGPL-3.0。AI 要你自己接模型，唔會跟機畀你模型。"
+  "kuaifan/dootask": "DooTask 係可自己架嘅團隊工作台，用嚟管看板、甘特圖、加密聊天同協同文件，仲有 AI 員工同 MCP。可以喺 Docker 跑。最新 release 係 v1.13.0。AGPL-3.0。AI 要你自己接模型，唔會跟機畀你模型。",
+  "meka-im/google-trends-for-agent": "google-trends-for-agent 係非官方嘅搜尋趨勢工具，用嚟畀 agent、命令列同 MCP 攞每日搜尋量。唔係 Google 官方 API，數字係用廣告錨點估出嚟。可以喺本機跑，要 Node.js 20。最新係 v0.2.72。MIT。唔會畀你模型。",
+  "synvia-corp/Open-Higgsfield": "Open Higgsfield 係圖像、影片同聲音嘅工作室，用嚟呼叫多個現成模型。你要自己帶平台鑰匙，或者喺自己張顯示卡跑模型。同 Higgsfield 無關。最新係 v0.1.1。MIT。工作室本身唔係模型，亦唔會畀你模型。",
+  "Johnson-Durui/Companion-Space": "伴學空間係本機嘅補習老師，用嚟將你睇唔明嗰頁交畀佢，邊畫邊問。講課要接一個模型，可以係訂閱、Ollama 或 API 金鑰。可以喺 Windows 用安裝包，其他系統要 Python 3.12 同 Node.js 24。最新係 v2.0.0。Apache-2.0。唔會跟機畀你模型。"
 }
