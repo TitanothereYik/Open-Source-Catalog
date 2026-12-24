@@ -1807,5 +1807,6 @@
   "kuaifan/dootask": "DooTask 係可自己架嘅團隊工作台，用嚟管看板、甘特圖、加密聊天同協同文件，仲有 AI 員工同 MCP。可以喺 Docker 跑。最新 release 係 v1.13.0。AGPL-3.0。AI 要你自己接模型，唔會跟機畀你模型。",
   "meka-im/google-trends-for-agent": "google-trends-for-agent 係非官方嘅搜尋趨勢工具，用嚟畀 agent、命令列同 MCP 攞每日搜尋量。唔係 Google 官方 API，數字係用廣告錨點估出嚟。可以喺本機跑，要 Node.js 20。最新係 v0.2.72。MIT。唔會畀你模型。",
   "synvia-corp/Open-Higgsfield": "Open Higgsfield 係圖像、影片同聲音嘅工作室，用嚟呼叫多個現成模型。你要自己帶平台鑰匙，或者喺自己張顯示卡跑模型。同 Higgsfield 無關。最新係 v0.1.1。MIT。工作室本身唔係模型，亦唔會畀你模型。",
-  "Johnson-Durui/Companion-Space": "伴學空間係本機嘅補習老師，用嚟將你睇唔明嗰頁交畀佢，邊畫邊問。講課要接一個模型，可以係訂閱、Ollama 或 API 金鑰。可以喺 Windows 用安裝包，其他系統要 Python 3.12 同 Node.js 24。最新係 v2.0.0。Apache-2.0。唔會跟機畀你模型。"
+  "Johnson-Durui/Companion-Space": "伴學空間係本機嘅補習老師，用嚟將你睇唔明嗰頁交畀佢，邊畫邊問。講課要接一個模型，可以係訂閱、Ollama 或 API 金鑰。可以喺 Windows 用安裝包，其他系統要 Python 3.12 同 Node.js 24。最新係 v2.0.0。Apache-2.0。唔會跟機畀你模型。",
+  "tradermonty/claude-trading-skills": "Claude Trading Skills 係一套 87 個嘅 Claude Code 技能，用嚟做市場分析、選股、回測同風險檢查。研究技能唔會落單，亦唔保證賺錢。部分篩選要用 FMP 金鑰，可以喺 Claude Code 裝。冇 GitHub release。MIT。唔會畀你模型。"
 }
