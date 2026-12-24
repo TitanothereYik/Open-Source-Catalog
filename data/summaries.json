@@ -1809,5 +1809,6 @@
   "synvia-corp/Open-Higgsfield": "Open Higgsfield 係圖像、影片同聲音嘅工作室，用嚟呼叫多個現成模型。你要自己帶平台鑰匙，或者喺自己張顯示卡跑模型。同 Higgsfield 無關。最新係 v0.1.1。MIT。工作室本身唔係模型，亦唔會畀你模型。",
   "Johnson-Durui/Companion-Space": "伴學空間係本機嘅補習老師，用嚟將你睇唔明嗰頁交畀佢，邊畫邊問。講課要接一個模型，可以係訂閱、Ollama 或 API 金鑰。可以喺 Windows 用安裝包，其他系統要 Python 3.12 同 Node.js 24。最新係 v2.0.0。Apache-2.0。唔會跟機畀你模型。",
   "tradermonty/claude-trading-skills": "Claude Trading Skills 係一套 87 個嘅 Claude Code 技能，用嚟做市場分析、選股、回測同風險檢查。研究技能唔會落單，亦唔保證賺錢。部分篩選要用 FMP 金鑰，可以喺 Claude Code 裝。冇 GitHub release。MIT。唔會畀你模型。",
-  "kevintngo/vfx-forge": "VFX Forge 係 15 個瀏覽器嘅即時特效，用嚟用 WebGL2 同 GLSL 畫火焰、雲、閃電同傳送門。冇貼圖，亦唔使安裝。場景好食顯示卡，跑得慢可以調低畫質。有閃光，要喺桌面瀏覽器開。冇 GitHub release。MIT。唔會畀你模型。"
+  "kevintngo/vfx-forge": "VFX Forge 係 15 個瀏覽器嘅即時特效，用嚟用 WebGL2 同 GLSL 畫火焰、雲、閃電同傳送門。冇貼圖，亦唔使安裝。場景好食顯示卡，跑得慢可以調低畫質。有閃光，要喺桌面瀏覽器開。冇 GitHub release。MIT。唔會畀你模型。",
+  "directed-games/charbaby": "charbaby 用參考相喺本機做出有骨架同材質嘅寫實三維角色，用嚟輸出 Three.js、Blender 同 Unreal。要 Python 3.12 同 Blender，CUDA 可選。部分模型同資產要另外下載。效果仍未通過獨立審核。冇 GitHub release。MIT。唔會畀你現成角色庫。"
 }
