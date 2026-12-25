@@ -1810,5 +1810,8 @@
   "Johnson-Durui/Companion-Space": "伴學空間係本機嘅補習老師，用嚟將你睇唔明嗰頁交畀佢，邊畫邊問。講課要接一個模型，可以係訂閱、Ollama 或 API 金鑰。可以喺 Windows 用安裝包，其他系統要 Python 3.12 同 Node.js 24。最新係 v2.0.0。Apache-2.0。唔會跟機畀你模型。",
   "tradermonty/claude-trading-skills": "Claude Trading Skills 係一套 87 個嘅 Claude Code 技能，用嚟做市場分析、選股、回測同風險檢查。研究技能唔會落單，亦唔保證賺錢。部分篩選要用 FMP 金鑰，可以喺 Claude Code 裝。冇 GitHub release。MIT。唔會畀你模型。",
   "kevintngo/vfx-forge": "VFX Forge 係 15 個瀏覽器嘅即時特效，用嚟用 WebGL2 同 GLSL 畫火焰、雲、閃電同傳送門。冇貼圖，亦唔使安裝。場景好食顯示卡，跑得慢可以調低畫質。有閃光，要喺桌面瀏覽器開。冇 GitHub release。MIT。唔會畀你模型。",
-  "directed-games/charbaby": "charbaby 用參考相喺本機做出有骨架同材質嘅寫實三維角色，用嚟輸出 Three.js、Blender 同 Unreal。要 Python 3.12 同 Blender，CUDA 可選。部分模型同資產要另外下載。效果仍未通過獨立審核。冇 GitHub release。MIT。唔會畀你現成角色庫。"
+  "directed-games/charbaby": "charbaby 用參考相喺本機做出有骨架同材質嘅寫實三維角色，用嚟輸出 Three.js、Blender 同 Unreal。要 Python 3.12 同 Blender，CUDA 可選。部分模型同資產要另外下載。效果仍未通過獨立審核。冇 GitHub release。MIT。唔會畀你現成角色庫。",
+  "yetone/alma": "Alma 係 AI 代理外殼，亦係 herdr 嘅圖形客戶端，用嚟喺電腦同手機睇 Claude Code、Codex 同 pi 嘅對話。自己都有代理，要模型供應商嘅 API key。原始碼 MIT。有版本標籤，GitHub releases 冇安裝包。唔會畀你 herdr 本身。",
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": "LokoSpace 呢個倉係插件開發套件，用嚟寫可以裝入 LokoSpace 嘅 AI 插件同示範。桌面程式要喺官網另外下載，原始碼唔喺呢度。MCP 要授權帳戶。冇 GitHub release。MIT。唔會畀你桌面程式本身。",
+  "852wa/JIZURA": "JIZURA 係瀏覽器嘅文字 PV 工具，用嚟將歌詞自動砌成動態字幕同 MP4。歌詞同歌曲留喺本機，字型會向 Google Fonts 攞。MP4 要瀏覽器支援 WebCodecs。有 After Effects 面板。MIT。唔會畀你歌曲授權。"
 }
