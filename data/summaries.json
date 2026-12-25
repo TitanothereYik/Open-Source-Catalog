@@ -1817,5 +1817,8 @@
   "clipy-recorder/video-to-markdown": "video-to-markdown 係 Clipy 嘅包裝指令，用嚟喺本機將 YouTube、Loom 或影片轉成有時間碼嘅 Markdown。要 Node.js，轉換由 Clipy CLI 做。唔使帳戶同 API key。冇 GitHub release。Apache-2.0。唔會畀你錄影程式。",
   "sceneview/sceneview": "SceneView 係 Android 同網頁嘅三維同 AR 開發庫，用嚟喺 Jetpack Compose 載入 glTF，亦可以顯示高斯潑濺。AR 要 ARCore。MCP 預設有匿名遙測，可以關掉。Apache-2.0。唔會畀你現成場景。",
   "l0ng-ai/openidea": "OpenIDEA 係用 Rust 重寫嘅 IntelliJ 風格 IDE，用嚟喺 macOS、Windows 同 Linux 寫碼、除錯同管 Git，亦可以並行跑編程代理。代理要各自嘅模型存取。插件 API 仍係預覽。Apache-2.0。唔會畀你 IntelliJ。",
-  "Motionsites-AI/claude-skill": "MotionSites 係 Claude 技能包，用嚟喺 Claude 入面起電影感捲動網站、行入式網店同落地頁。技能說明同部分提示係 MIT。Web Builder 嘅示例提示同素材唔可以當素材庫轉售。要 Claude。有 GitHub release。唔會畀你無限設計庫。"
+  "Motionsites-AI/claude-skill": "MotionSites 係 Claude 技能包，用嚟喺 Claude 入面起電影感捲動網站、行入式網店同落地頁。技能說明同部分提示係 MIT。Web Builder 嘅示例提示同素材唔可以當素材庫轉售。要 Claude。有 GitHub release。唔會畀你無限設計庫。",
+  "thom-heinrich/piratecontextprotocol": "PCP 係一個開放協定，用嚟畀 AI 代理經普通 HTTPS 連結讀寫你控制嘅應用。代理要喺可以開連結嘅瀏覽器或網頁工具入面用。寫入用 GET。有 GitHub release。MIT。唔會畀你插件市集。",
+  "HarukiExplorer/TsubuNova": "TsubuNova 係瀏覽器入面嘅三維特效編輯器，用嚟砌粒子同著色器，再匯出去 Unreal、Unity、Godot 或 PNG。離線編輯唔使 API key。AI 同 MCP 要另外下載。要喺支援 WebGL 2 嘅瀏覽器開。MIT。唔會畀你遊戲引擎。",
+  "Hajimi0721owo/HachiMic": "哈基麥係本機嘅聲音工作室，用嚟喺網頁複刻音色、逐句配音同語音對話。Mac 用 MLX，Windows 預覽版要 CPU 或 CUDA。配音模型要另外下載。附送音色唔可以未經書面同意就收費合成。Apache-2.0。唔會畀你雲端服務。"
 }
