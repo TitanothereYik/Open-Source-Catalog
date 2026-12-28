@@ -1825,5 +1825,7 @@
   "krakenfx/kraken-cli": "Kraken CLI 係官方嘅終端工具，用嚟喺 Kraken 睇行情同模擬交易，亦可以經 MCP 畀代理落單。模擬交易唔使帳戶。真實落單要 API key，命令列唔會再問。支援 macOS 同 Linux，Windows 要用 WSL。MIT。唔會畀你保證盈利。",
   "nyosegawa/muse-talk": "muse-talk 係 Muse 空間範本同技能，用嚟叫 Muse 喺對話入面起一個可以用自己角色同聲線傾偈嘅空間。要 Muse，回覆同表情都由 Muse 生成。聲線模型要另外下載，部分模型商業用途有條件。冇 GitHub release。Apache-2.0。唔會畀你 Muse 本身。",
   "Orkas-AI/Orkas-VideoStudio": "Orkas VideoStudio 係畀編程代理用嘅影片工具，用嚟喺本機剪片、做動態圖像、加旁白同字幕，再輸出 MP4。要 Node 22 同 ffmpeg。剪接唔使 API key，生成圖像、影片或語音就要自己嘅供應商帳戶。MIT。唔會畀你託管後台。",
-  "garycaogan/gary-hometown-3d": "江南老家係 Blender 嘅場景工程，用嚟喺 Blender 由程式搭出老屋同院子，再渲成一鏡到底。冇 NVIDIA 卡都可以跑，只係慢啲。場景同文件係 CC BY 4.0，要註明出處。有 GitHub release。程式 MIT。唔會畀你 Blender 本身。"
+  "garycaogan/gary-hometown-3d": "江南老家係 Blender 嘅場景工程，用嚟喺 Blender 由程式搭出老屋同院子，再渲成一鏡到底。冇 NVIDIA 卡都可以跑，只係慢啲。場景同文件係 CC BY 4.0，要註明出處。有 GitHub release。程式 MIT。唔會畀你 Blender 本身。",
+  "lymvista/DeskDive": "DeskDive 係用 Rust 寫嘅桌面代理，用嚟畀模型或編程代理睇畫面同操作電腦。支援 Linux、macOS 同 Windows。高風險動作要喺本機 Confirm。macOS 版未簽署。Wayland 暫時只可以截圖。Apache-2.0 或 MIT。唔會畀你模型。",
+  "nekt0/free-trading-apis": "OpenTape 係交易資料嘅工作台，用嚟喺瀏覽器查 42 個公開接口、睇 20 個加密市場預測同回測六個策略。公開接口唔使 API key。佢唔會落真實單。冇 GitHub release。MIT。唔會畀你保證盈利。"
 }
