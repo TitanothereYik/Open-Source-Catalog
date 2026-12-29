@@ -1828,5 +1828,7 @@
   "garycaogan/gary-hometown-3d": "江南老家係 Blender 嘅場景工程，用嚟喺 Blender 由程式搭出老屋同院子，再渲成一鏡到底。冇 NVIDIA 卡都可以跑，只係慢啲。場景同文件係 CC BY 4.0，要註明出處。有 GitHub release。程式 MIT。唔會畀你 Blender 本身。",
   "lymvista/DeskDive": "DeskDive 係用 Rust 寫嘅桌面代理，用嚟畀模型或編程代理睇畫面同操作電腦。支援 Linux、macOS 同 Windows。高風險動作要喺本機 Confirm。macOS 版未簽署。Wayland 暫時只可以截圖。Apache-2.0 或 MIT。唔會畀你模型。",
   "nekt0/free-trading-apis": "OpenTape 係交易資料嘅工作台，用嚟喺瀏覽器查 42 個公開接口、睇 20 個加密市場預測同回測六個策略。公開接口唔使 API key。佢唔會落真實單。冇 GitHub release。MIT。唔會畀你保證盈利。",
-  "Anil-matcha/open-skydive": "Open Skydive 係語音同畫面代理，用嚟聽你講嘢之後喺電腦操作滑鼠同鍵盤。macOS 應用要 14 或更新同 Apple 晶片，未公證。Windows 同 Linux 有客戶端。要模型、API key，或者已登入嘅 Codex 或 Claude Code。MIT。唔會畀你模型。"
+  "Anil-matcha/open-skydive": "Open Skydive 係語音同畫面代理，用嚟聽你講嘢之後喺電腦操作滑鼠同鍵盤。macOS 應用要 14 或更新同 Apple 晶片，未公證。Windows 同 Linux 有客戶端。要模型、API key，或者已登入嘅 Codex 或 Claude Code。MIT。唔會畀你模型。",
+  "corpdock-ai/corpdock": "CorpDock 係中小企嘅自架 AI 代理工作台，用嚟喺一部機用 Docker 部署知識庫同審批。要 API key 或者本機 Ollama。飛書、釘釘同企業微信要各自帳號。示範站唔好放真密鑰。Apache-2.0。唔會畀你模型。",
+  "conorbronsdon/avoid-ai-writing": "avoid-ai-writing 係寫作 skill，用嚟搵出似 AI 嘅句式，再喺原稿事實範圍內改寫。規則同偵測器主要對英文。要裝入 Claude Code、Codex 或其他代理。佢只係訊號，唔係斷定邊個寫。MIT。唔會畀你模型。"
 }
