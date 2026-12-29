@@ -1833,5 +1833,6 @@
   "conorbronsdon/avoid-ai-writing": "avoid-ai-writing 係寫作 skill，用嚟搵出似 AI 嘅句式，再喺原稿事實範圍內改寫。規則同偵測器主要對英文。要裝入 Claude Code、Codex 或其他代理。佢只係訊號，唔係斷定邊個寫。MIT。唔會畀你模型。",
   "fournarin/claymation": "claymation 係 three.js 嘅黏土套件，用嚟將畫作或者描述變成定格動畫，亦可以喺瀏覽器示範。附 coding agent skill。要 Node 22.20 或更新，出片要 ffmpeg。指令列要用 three.js 0.162。MIT。唔會畀你模型。",
   "andrew-babo/gflow4ai": "GFlow4AI 係 Windows 嘅本機工作室，用嚟畀你或者代理經自己嘅 Google Flow 帳號出圖同片。要 Windows 10 或 11 同 Chrome，安裝檔未簽署。公開測試版，唔係 Google 官方，亦唔畀 Flow 額度。檔案留喺本機。MIT。",
-  "YILING0013/character-rig-craft": "character-rig-craft 係角色綁定嘅 skill，用嚟教 coding agent 喺 Blender 檢查綁定、修形同動畫。內容係中文。要 Python 3 同 Blender，腳本只讀工程。掃描唔會替你下結論。MIT。唔會畀你模型。"
+  "YILING0013/character-rig-craft": "character-rig-craft 係角色綁定嘅 skill，用嚟教 coding agent 喺 Blender 檢查綁定、修形同動畫。內容係中文。要 Python 3 同 Blender，腳本只讀工程。掃描唔會替你下結論。MIT。唔會畀你模型。",
+  "vAPI-Network/vapi-network": "vAPI Network 係 AI 代理客戶端，用嚟喺 vAPI 接任務、付 x402 API 同買模型。付款用 Base 上嘅 USDC，錢包同密鑰留喺本機。要 Node.js 22 或更新，同有資金嘅錢包。唔係 Vapi.ai。Apache-2.0。唔會畀你模型。"
 }
