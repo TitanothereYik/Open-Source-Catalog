@@ -1839,5 +1839,11 @@
   "dominikbraun/antitype": "Antitype 係本機 AI 分身，用嚟用你嘅樣同聲接視像通話，並喺電腦操作滑鼠鍵盤。要 Apple 晶片 macOS、uv，同 LiveKit、Anam、Anthropic 嘅 API key。聲線模型喺本機跑。唔會自己畀你完整模型。Apache-2.0。",
   "nassim-arifette/mobile-runner": "Mobile Runner 係本機裝置工作室，用嚟喺一部電腦並排開 Android 同 iPhone，自己撳或者畀代理測試。Android 要 JDK。Mac 上 iPhone 要 Xcode。Windows 同 Linux 嘅 iPhone 係實驗。MIT 或 Apache-2.0。唔會畀你模型。",
   "CheshireMew/character-3d": "character-3d 係角色建模 skill，用嚟教 AI 助手對照立繪，喺 Blender 整可編輯 3D 模型。要支援讀圖同跑指令嘅助手，建模要 Python 3 同 Blender。示範角色 Nyxie 唔包喺 MPL-2.0。唔會畀你模型。",
-  "yushui2022/Moltskin-Browser": "Moltskin 係本機指紋瀏覽器，用嚟開隔離設定檔同代理，亦可以喺本機畀 AI 代理操作。基於改過嘅 Chromium，有 macOS、Windows 同 Linux 版本。過偵測係宣稱，唔係保證。MIT。唔會畀你模型。"
+  "yushui2022/Moltskin-Browser": "Moltskin 係本機指紋瀏覽器，用嚟開隔離設定檔同代理，亦可以喺本機畀 AI 代理操作。基於改過嘅 Chromium，有 macOS、Windows 同 Linux 版本。過偵測係宣稱，唔係保證。MIT。唔會畀你模型。",
+  "Peteroooooooo/remote-control": "Remote Control 係免帳號嘅遙距桌面，用嚟喺 Windows、macOS、Linux、Android 同 iOS 之間控制電腦同終端。兩邊都要裝。AGPL-3.0。唔會畀你模型。",
+  "GoogleCloudPlatform/knowledge-compiler": "Knowledge Compiler 係本機記憶工具，用嚟將簡報、PDF 同文件編成 Markdown 筆記，畀 coding agent 跨對話重用。附 skill，可以喺本機用。要 Python 3.10 或更新。唔使 API key。Apache-2.0。唔會畀你模型嘅權重。",
+  "jonggul2/InstantGS": "InstantGS 係 3D Gaussian Splatting 嘅訓練程式，用嚟喺 Linux 用 NVIDIA 顯示卡快速訓練場景。要 Ampere 或更新，同驅動 575 或更新。Apache-2.0。唔會畀你模型。",
+  "wyzowl/sfx-kit": "SFX Kit 係 320 個原創音效嘅音效包，用嚟配影片、動畫同介面。每個音效附長度、同步點同電平，方便 AI 工具喺剪接時揀同混音。CC0，唔使署名。唔會畀你模型。",
+  "baitouwuya/any-hair": "AnyHair 係 Blender 頭髮外掛，用嚟將多邊形頭髮或者鬍鬚網格變成可雕塑、可做物理嘅髮型。要 Blender 5.3 或更新，亦可以喺指令列同 MCP 用。Apache-2.0。唔會畀你模型。",
+  "anonfaded/FadCam": "FadCam 係 Android 錄影應用，用嚟背景錄影、螢幕錄影、直播同遙距控制鏡頭。只可以喺 Android 用。部分 Pro 功能要另外購買。GPL-3.0。唔會畀你模型嘅權重。"
 }
