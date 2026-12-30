@@ -1845,5 +1845,10 @@
   "jonggul2/InstantGS": "InstantGS 係 3D Gaussian Splatting 嘅訓練程式，用嚟喺 Linux 用 NVIDIA 顯示卡快速訓練場景。要 Ampere 或更新，同驅動 575 或更新。Apache-2.0。唔會畀你模型。",
   "wyzowl/sfx-kit": "SFX Kit 係 320 個原創音效嘅音效包，用嚟配影片、動畫同介面。每個音效附長度、同步點同電平，方便 AI 工具喺剪接時揀同混音。CC0，唔使署名。唔會畀你模型。",
   "baitouwuya/any-hair": "AnyHair 係 Blender 頭髮外掛，用嚟將多邊形頭髮或者鬍鬚網格變成可雕塑、可做物理嘅髮型。要 Blender 5.3 或更新，亦可以喺指令列同 MCP 用。Apache-2.0。唔會畀你模型。",
-  "anonfaded/FadCam": "FadCam 係 Android 錄影應用，用嚟背景錄影、螢幕錄影、直播同遙距控制鏡頭。只可以喺 Android 用。部分 Pro 功能要另外購買。GPL-3.0。唔會畀你模型嘅權重。"
+  "anonfaded/FadCam": "FadCam 係 Android 錄影應用，用嚟背景錄影、螢幕錄影、直播同遙距控制鏡頭。只可以喺 Android 用。部分 Pro 功能要另外購買。GPL-3.0。唔會畀你模型嘅權重。",
+  "DeadInternetStudios/wet-pixels": "Wet Pixels 係像素畫 skill 同 Python 工具，用嚟畫像素、出動畫同匯出精靈圖。可以喺 Godot 控制即時燈光同天氣。而家係 alpha。要 Python 3.10 或更新。MIT。唔會畀你模型嘅權重。",
+  "arecformat/arec": "AREC 係畀 AI 代理讀螢幕錄影嘅 Markdown 格式，用嚟將旁白同意圖對返時間戳畫面。呢個庫有規格、schema 同檢查器，唔係錄影程式。規格係 CC0，檢查器係 MIT。可以喺本機驗證。唔會畀你模型。",
+  "x86sim/x86sim": "x86Sim 係 Linux 上嘅 Apple 裝置模擬器，用嚟喺電腦跑 iPhone、iPad 同 macOS，自己撳或者畀代理測試。系統映像由 Apple 下載。要先睇 Apple 條款。GPL-3.0。唔會畀你模型。",
+  "qusong0627/QuantMind": "QuantMind 係量化研究同模擬交易平台，用嚟做因子、回測同 A 股 T+1 模擬盤。唔會落真實單。建議 Ubuntu 同 Docker，要 Python 3.10 或更新。可以喺本機跑。AGPL-3.0。唔會畀你模型嘅權重。",
+  "OneMoh/html-explainer": "html-explainer 係講解影片 skill，用嚟將一個主題做成有配音、字幕同封面嘅 MP4。畫面用 HTML 寫，唔使影片生成模型。要 Python 3.9 同 Node 18 或更新，可以喺本機跑。MIT。唔會畀你模型。"
 }
