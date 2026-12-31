@@ -1852,5 +1852,7 @@
   "qusong0627/QuantMind": "QuantMind 係量化研究同模擬交易平台，用嚟做因子、回測同 A 股 T+1 模擬盤。唔會落真實單。建議 Ubuntu 同 Docker，要 Python 3.10 或更新。可以喺本機跑。AGPL-3.0。唔會畀你模型嘅權重。",
   "OneMoh/html-explainer": "html-explainer 係講解影片 skill，用嚟將一個主題做成有配音、字幕同封面嘅 MP4。畫面用 HTML 寫，唔使影片生成模型。要 Python 3.9 同 Node 18 或更新，可以喺本機跑。MIT。唔會畀你模型。",
   "aicodedecode/awesome-muse-skills": "Awesome Muse Skills 係 skill 目錄，用嚟畀 Muse、Claude 或其他代理揀同安裝 SKILL.md。入面有原創同匯入技能。要裝喺支援 skills 嘅代理。MIT。唔會畀你模型。",
-  "hehehai/AudioSmith": "AudioSmith 係 Mac 語音工作室，用嚟做配音、克隆聲線、有聲書、配音翻譯同轉錄。要 macOS 15 或更新同 Apple 晶片。語音模型要另外下載。可以喺本機跑。AGPL-3.0。唔會預先畀你齊模型嘅權重。"
+  "hehehai/AudioSmith": "AudioSmith 係 Mac 語音工作室，用嚟做配音、克隆聲線、有聲書、配音翻譯同轉錄。要 macOS 15 或更新同 Apple 晶片。語音模型要另外下載。可以喺本機跑。AGPL-3.0。唔會預先畀你齊模型嘅權重。",
+  "superradcompany/microsandbox": "Microsandbox 係本機同雲端 microVM，用嚟喺硬件隔離入面跑 AI 代理同唔可信程式。支援 Linux、macOS 同 Windows。雲端係另外服務。Apache-2.0。唔會畀你模型嘅權重。",
+  "Eigenwise/atomic-agents": "Atomic Agents 係 Python 代理框架，用嚟將代理寫成一入一出嘅普通程式，再由你自己嘅程式決定下一步。要 Python 3.12 或更新，同模型 API key。可以喺本機寫。MIT。唔會畀你模型。"
 }
