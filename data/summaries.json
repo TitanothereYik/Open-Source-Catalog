@@ -1861,5 +1861,9 @@
   "farrashaykar/not-just-x": "not-just-x 係寫作 skill，用嚟找出機器腔再改寫，並保留事實同語氣。英文、印尼文同中文可用，日文、韓文同法文仍係測試。要 Node.js 20 或更新，可以喺本機跑。MIT。唔會畀你模型嘅權重。",
   "ai-forever/Kandinsky3D": "Kandinsky3D 係圖像轉 3D 程式，用嚟由一張圖整三角網格，再加 PBR 材質並匯出 GLB。權重要另外下載。要 NVIDIA 顯示卡，計算能力 8.0 或更新。可以喺本機跑。Apache-2.0。唔會預先畀你模型嘅權重。",
   "Jonnyhlkw/muse-xkit": "muse-xkit 係讀 X 嘅 skill 同工具，用嚟畀代理讀帖、睇評論、搜尋同睇趨勢。唔使 X API key 同 cookie，只讀唔發帖。公開通道可能失效。可以喺本機用 Python 3 跑。MIT。唔會畀你模型。",
-  "hindsightai/flywheel": "Flywheel 係記憶優先嘅代理系統，用嚟畀一隊代理記住結果，再決定下一步。要 Node.js 22.19 或更新，同 Claude Code 或 Codex 訂閱或 API key。可以喺本機跑，首次會下載數 GB。MIT。唔會畀你模型。"
+  "hindsightai/flywheel": "Flywheel 係記憶優先嘅代理系統，用嚟畀一隊代理記住結果，再決定下一步。要 Node.js 22.19 或更新，同 Claude Code 或 Codex 訂閱或 API key。可以喺本機跑，首次會下載數 GB。MIT。唔會畀你模型。",
+  "EstebanPdN/CitroGX": "CitroGX 係 3DS 繪圖引擎，用嚟為 GameCube 或 Wii 移植同新程式寫 PICA200 指令。要 devkitPro、CMake 同 Ninja。可以喺電腦模擬畫面。唔包遊戲 ROM。MIT。唔會畀你模型嘅權重。",
+  "gokayfem/conceptual-smooth-rigging": "conceptual-smooth-rigging 係 Blender 綁定 skill，用嚟由簡報整場景、改動作同修變形。要 Node.js 22.20 同本機 Blender。示範模型同外部權重另有授權。可以喺本機用。MIT。唔會畀你模型嘅權重。",
+  "georgevibing/raysynapse": "RaySynapse 係 3D 遊戲渲染器，用嚟喺 Windows、瀏覽器、Linux 同 Android 畫即時畫面。Windows 用 Direct3D 12，瀏覽器用 WebGPU。MIT。唔會畀你模型嘅權重。",
+  "wondelai/skills": "wondelai/skills 係 skill 包，用嚟按知名書本方法處理商業、設計同程式問題。而家有 67 個 skill。要裝喺支援 skills 嘅代理。MIT。唔會畀你模型。"
 }
