@@ -1866,5 +1866,6 @@
   "gokayfem/conceptual-smooth-rigging": "conceptual-smooth-rigging 係 Blender 綁定 skill，用嚟由簡報整場景、改動作同修變形。要 Node.js 22.20 同本機 Blender。示範模型同外部權重另有授權。可以喺本機用。MIT。唔會畀你模型嘅權重。",
   "georgevibing/raysynapse": "RaySynapse 係 3D 遊戲渲染器，用嚟喺 Windows、瀏覽器、Linux 同 Android 畫即時畫面。Windows 用 Direct3D 12，瀏覽器用 WebGPU。MIT。唔會畀你模型嘅權重。",
   "wondelai/skills": "wondelai/skills 係 skill 包，用嚟按知名書本方法處理商業、設計同程式問題。而家有 67 個 skill。要裝喺支援 skills 嘅代理。MIT。唔會畀你模型。",
-  "LucasLuchetta/GeoMeshy": "GeoMeshy 係 3D 工具同 skill，用嚟畀代理用腳本砌網格，再喺 CPU 渲染同改正。唔使 Blender 同 GPU。要 Rust。腳本會用你嘅權限跑。MIT。唔會畀你模型。"
+  "LucasLuchetta/GeoMeshy": "GeoMeshy 係 3D 工具同 skill，用嚟畀代理用腳本砌網格，再喺 CPU 渲染同改正。唔使 Blender 同 GPU。要 Rust。腳本會用你嘅權限跑。MIT。唔會畀你模型。",
+  "openindo/openindo.com": "OpenIndo 係開發者網域登記同 MCP，用嚟申請 .indo.dev、查 WHOIS 同畀代理操作。要 GitHub 登入。免費網域要 5 個字元或以上，首年免費。MIT。呢個工具唔會畀你模型，喺呢度只係目錄同登記嘅工具。"
 }
